@@ -450,6 +450,18 @@ ul.things-bonus li { background: var(--stat); border: 1px dashed var(--line); bo
 .el ul.tad-bullets.tad-indent { margin: 0.3rem 0 0.9rem 1.75rem; }
 .el ul.tad-bullets.tad-indent li { font-size: 0.97em; }
 .el p.wu-div.wu-ball { font-size: 0.9rem; margin: 1.1rem 0 1rem; opacity: 0.85; }
+
+/* Dec 6, 2026 (t822u): numbered lists render as lists, with card layout when items have a bold headline */
+ol.ranked-list { list-style: none; margin: 0 0 1rem; padding: 0; }
+ol.ranked-list li { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.55rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.85rem; margin: 0 0 0.55rem; }
+ol.ranked-list .ranked-num { font: 800 1.15rem/1.2 system-ui, sans-serif; color: var(--navy); }
+ol.ranked-list .ranked-head { font: 700 1.02rem/1.3 system-ui, sans-serif; margin: 0 0 0.28rem; }
+ol.ranked-list .ranked-body { margin: 0; font-size: 0.98rem; line-height: 1.45; }
+ol.brief { margin: 0 0 1rem; padding-left: 1.4rem; }
+ol.brief li { margin: 0 0 0.55rem; }
+@media (max-width: 640px) {
+  ol.ranked-list li { grid-template-columns: 1.8rem 1fr; padding: 0.6rem 0.7rem; }
+}
 </style>
 </head>
 <body id="top">
@@ -461,11 +473,11 @@ ul.things-bonus li { background: var(--stat); border: 1px dashed var(--line); bo
       <nav class="archive" aria-label="Archive">
         <h2>Archive</h2>
         <ul>
+          <li><a href="briefs/2026-12-06.html">Sunday, Dec 6, 2026</a></li>
           <li><a href="briefs/2026-12-05.html">Saturday, Dec 5, 2026</a></li>
           <li><a href="briefs/2026-12-04.html">Friday, Dec 4, 2026</a></li>
           <li><a href="briefs/2026-12-03.html">Thursday, Dec 3, 2026</a></li>
           <li><a href="briefs/2026-12-02.html">Wednesday, Dec 2, 2026</a></li>
-          <li><a href="briefs/2026-12-01.html">Tuesday, Dec 1, 2026</a></li>
           <li class="current" aria-current="page"><a href="archive.html">All briefs</a></li>
         </ul>
       </nav>
@@ -476,6 +488,7 @@ ul.things-bonus li { background: var(--stat); border: 1px dashed var(--line); bo
 <section id="m-2026-12">
   <h2>December 2026</h2>
   <ul>
+    <li><a href="briefs/2026-12-06.html">Sunday, Dec 6, 2026</a></li>
     <li><a href="briefs/2026-12-05.html">Saturday, Dec 5, 2026</a></li>
     <li><a href="briefs/2026-12-04.html">Friday, Dec 4, 2026</a></li>
     <li><a href="briefs/2026-12-03.html">Thursday, Dec 3, 2026</a></li>
