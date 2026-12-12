@@ -462,6 +462,20 @@ ol.brief li { margin: 0 0 0.55rem; }
 @media (max-width: 640px) {
   ol.ranked-list li { grid-template-columns: 1.8rem 1fr; padding: 0.6rem 0.7rem; }
 }
+
+/* Dec 12, 2026 (pt915u): two-column comparison cards for scheme breakdowns */
+.vs-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0.8rem 0 0.6rem; }
+.vs-col { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 8px; padding: 0.7rem 0.85rem 0.3rem; }
+.vs-col.vs-b { border-top-color: var(--accent); }
+.vs-col .vs-name { font: 800 0.82rem/1.25 system-ui, -apple-system, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin: 0 0 0.5rem; }
+.vs-col.vs-b .vs-name { color: var(--accent-ink); }
+.vs-col ul { list-style: none; margin: 0; padding: 0; }
+.vs-col li { padding: 0.45rem 0; border-top: 1px dotted var(--line); font-size: 0.92rem; line-height: 1.4; }
+.vs-col .vs-label { display: block; font: 700 0.7rem/1.2 system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.15rem; }
+.vs-note { font-size: 0.85rem; color: var(--muted); margin: 0 0 1.1rem; }
+@media (max-width: 640px) {
+  .vs-compare { grid-template-columns: 1fr; gap: 0.6rem; }
+}
 </style>
 </head>
 <body id="top">
@@ -473,11 +487,11 @@ ol.brief li { margin: 0 0 0.55rem; }
       <nav class="archive" aria-label="Archive">
         <h2>Archive</h2>
         <ul>
+          <li><a href="briefs/2026-12-12.html">Saturday, Dec 12, 2026</a></li>
           <li><a href="briefs/2026-12-11.html">Friday, Dec 11, 2026</a></li>
           <li><a href="briefs/2026-12-10.html">Thursday, Dec 10, 2026</a></li>
           <li><a href="briefs/2026-12-09.html">Wednesday, Dec 9, 2026</a></li>
           <li><a href="briefs/2026-12-08.html">Tuesday, Dec 8, 2026</a></li>
-          <li><a href="briefs/2026-12-07.html">Monday, Dec 7, 2026</a></li>
           <li class="current" aria-current="page"><a href="archive.html">All briefs</a></li>
         </ul>
       </nav>
@@ -488,6 +502,7 @@ ol.brief li { margin: 0 0 0.55rem; }
 <section id="m-2026-12">
   <h2>December 2026</h2>
   <ul>
+    <li><a href="briefs/2026-12-12.html">Saturday, Dec 12, 2026</a></li>
     <li><a href="briefs/2026-12-11.html">Friday, Dec 11, 2026</a></li>
     <li><a href="briefs/2026-12-10.html">Thursday, Dec 10, 2026</a></li>
     <li><a href="briefs/2026-12-09.html">Wednesday, Dec 9, 2026</a></li>
