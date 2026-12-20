@@ -476,6 +476,21 @@ ol.brief li { margin: 0 0 0.55rem; }
 @media (max-width: 640px) {
   .vs-compare { grid-template-columns: 1fr; gap: 0.6rem; }
 }
+
+/* Dec 19, 2026 (pt1092u): top CFP First Round schedule table only. The shared .brief-table first column
+   is a narrow right-aligned rank column; widen and left-align the game column here. */
+table.brief-table.cfp-sched { table-layout: fixed; }
+table.brief-table.cfp-sched td:first-child, table.brief-table.cfp-sched th:first-child { text-align: left; width: 58%; min-width: 11rem; }
+table.brief-table.cfp-sched td:nth-child(2), table.brief-table.cfp-sched th:nth-child(2) { width: 20%; white-space: nowrap; }
+table.brief-table.cfp-sched td:nth-child(3), table.brief-table.cfp-sched th:nth-child(3) { width: 22%; }
+ul.brief li > ul.brief.sub { margin: 0.35rem 0 0; }
+
+/* Own-text pull quotes (added Dec 19, 2026): a pull quote that is Wake Up SEC's own text, with no
+   speaker, gets class "own": no quotation marks and no attribution line. Attributed quotes keep both. */
+figure.pull-quote.own blockquote p:first-child::before,
+figure.pull-quote.own blockquote p:last-child::after {
+  content: none;
+}
 </style>
 </head>
 <body id="top">
@@ -487,11 +502,11 @@ ol.brief li { margin: 0 0 0.55rem; }
       <nav class="archive" aria-label="Archive">
         <h2>Archive</h2>
         <ul>
+          <li><a href="briefs/2026-12-20.html">Sunday, Dec 20, 2026</a></li>
           <li><a href="briefs/2026-12-19.html">Saturday, Dec 19, 2026</a></li>
           <li><a href="briefs/2026-12-18.html">Friday, Dec 18, 2026</a></li>
           <li><a href="briefs/2026-12-17.html">Thursday, Dec 17, 2026</a></li>
           <li><a href="briefs/2026-12-16.html">Wednesday, Dec 16, 2026</a></li>
-          <li><a href="briefs/2026-12-15.html">Tuesday, Dec 15, 2026</a></li>
           <li class="current" aria-current="page"><a href="archive.html">All briefs</a></li>
         </ul>
       </nav>
@@ -502,6 +517,7 @@ ol.brief li { margin: 0 0 0.55rem; }
 <section id="m-2026-12">
   <h2>December 2026</h2>
   <ul>
+    <li><a href="briefs/2026-12-20.html">Sunday, Dec 20, 2026</a></li>
     <li><a href="briefs/2026-12-19.html">Saturday, Dec 19, 2026</a></li>
     <li><a href="briefs/2026-12-18.html">Friday, Dec 18, 2026</a></li>
     <li><a href="briefs/2026-12-17.html">Thursday, Dec 17, 2026</a></li>
