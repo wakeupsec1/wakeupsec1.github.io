@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saturday, Dec. 26, 2026 · Wake Up SEC Daily Brief</title>
+  <meta name="description" content="🏈 Bowl week is here: No SEC games today but 10 SEC bowl games remain starting Tuesday in Birmingham. 🐘 A line in the sand: Alabama declined to pay up to...">
+  <style>
+:root {
+  --ink: #161513;
+  --muted: #5c574e;
+  --paper: #f4efe6;
+  --card: #fffcf7;
+  --line: #ddd4c6;
+  --accent: #8a1538;
+  --accent-ink: #6e102c;
+  --navy: #10243e;
+  --stat: #f7f0e6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+}
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+}
+.skip:focus {
+  left: 12px;
+  top: 12px;
+  z-index: 10;
+  background: #fff;
+  padding: 8px 12px;
+}
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.15rem 3rem;
+}
+.site-header {
+  background: var(--navy);
+  color: #f7f1e8;
+  padding: 1.35rem 0 1.5rem;
+  margin-bottom: 1.4rem;
+}
+.site-header .wrap { padding-bottom: 0; }
+.brand {
+  margin: 0 0 0.2rem;
+  font: 600 0.78rem/1.2 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e4d4b8;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.date {
+  margin: 0.45rem 0 0;
+  font: 500 0.95rem/1.3 system-ui, -apple-system, sans-serif;
+  color: #d7cbb6;
+}
+.dek {
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: #f3eee6;
+}
+.archive {
+  margin-top: 1.15rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.88rem;
+}
+.archive h2 {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d7cbb6;
+  font-weight: 650;
+}
+.archive ul { margin: 0; padding: 0; list-style: none; }
+.archive a { color: #f3eee6; }
+.archive .current { font-weight: 650; }
+.toc {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.95rem 1.1rem 1.05rem;
+  margin: 0 0 1.6rem;
+}
+.toc p {
+  margin: 0 0 0.45rem;
+  font: 650 0.72rem/1.2 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.toc ol {
+  margin: 0;
+  padding: 0 0 0 1.2rem;
+}
+.toc li { margin: 0.15rem 0; }
+.toc a { color: var(--accent-ink); }
+a { color: var(--accent); }
+a:hover { color: var(--accent-ink); }
+h2, h3, h4 {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+section.block {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.15rem 1.15rem 0.35rem;
+  margin: 0 0 1.15rem;
+}
+section.block > h2 {
+  margin: 0 0 0.7rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 2px solid var(--navy);
+  font-size: 1.28rem;
+}
+.story {
+  margin: 0 0 1.15rem;
+  padding: 0 0 0.15rem;
+  border-top: 1px solid var(--line);
+}
+.story:first-of-type { border-top: 0; }
+.kicker {
+  margin: 0.9rem 0 0.15rem;
+  font: 650 0.72rem/1.2 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.story h3, .sub h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.08rem;
+}
+.caption {
+  margin: 0 0 0.55rem;
+  color: var(--muted);
+  font-style: italic;
+}
+p { margin: 0 0 0.75rem; }
+.sources a { font-family: system-ui, -apple-system, sans-serif; font-size: 0.92em; }
+blockquote {
+  margin: 0 0 0.35rem;
+  padding: 0.15rem 0 0.15rem 0.9rem;
+  border-left: 3px solid var(--navy);
+  font-size: 1.05rem;
+}
+blockquote cite {
+  display: block;
+  margin-top: 0.35rem;
+  font: 500 0.82rem/1.35 system-ui, -apple-system, sans-serif;
+  font-style: normal;
+  color: var(--muted);
+}
+.cite-link { margin: 0 0 1rem; font-size: 0.95rem; }
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.65rem;
+  margin: 0 0 1rem;
+}
+.metric {
+  background: var(--stat);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.7rem 0.75rem 0.8rem;
+}
+.metric .value {
+  display: block;
+  font: 700 1.35rem/1.1 system-ui, -apple-system, sans-serif;
+  color: var(--navy);
+}
+.metric .label, .metric .detail {
+  display: block;
+  margin-top: 0.28rem;
+  font: 0.78rem/1.35 system-ui, -apple-system, sans-serif;
+  color: var(--muted);
+}
+ul.brief, ol.brief {
+  margin: 0 0 0.9rem;
+  padding: 0 0 0 1.15rem;
+}
+ul.brief li, ol.brief li { margin: 0 0 0.7rem; }
+.table-wrap { overflow-x: auto; margin: 0 0 0.95rem; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.92rem;
+}
+th, td {
+  text-align: left;
+  padding: 0.4rem 0.55rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--stat);
+}
+.note {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+.back-top {
+  text-align: right;
+  margin: 0.4rem 0 1.2rem;
+  font: 600 0.88rem/1.3 system-ui, -apple-system, sans-serif;
+}
+.follow-cta a { display:inline-block; padding:10px 18px; border-radius:999px; background:#f3eee6; color:#111 !important; font-weight:650; text-decoration:none; margin-bottom:10px; }
+.tip-jar a { font-weight:650; }
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 0 0.4rem;
+  color: var(--muted);
+  font: 0.92rem/1.45 system-ui, -apple-system, sans-serif;
+}
+.site-footer p { margin: 0; }
+.home-link { color: #f3eee6; text-decoration: none; }
+.home-link:hover { text-decoration: underline; color: #fff; }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .site-header h1 { font-size: 1.7rem; }
+  section.block { padding: 1rem 0.9rem 0.25rem; }
+}
+
+section.block > h2 + .story { border-top: 0; }
+
+  
+/* What they said — pull-quote styles for wakeupsec.com briefs
+ * Added Nov 17, 2026. Inject into the copied <style> block on the NEXT brief
+ * publish. Do not commit or push a CSS-only change to already-published pages.
+ * Matches the existing cream/navy/serif brief look, but larger than the
+ * regular "What the writers are saying" blockquotes.
+ */
+figure.pull-quote {
+  margin: 0.15rem 0 1.5rem;
+  padding: 0.2rem 0.15rem 0.4rem 1.15rem;
+  border-left: 3px solid var(--navy);
+  background: transparent;
+}
+figure.pull-quote blockquote {
+  margin: 0;
+  padding: 0;
+  border-left: 0;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.42rem;
+  line-height: 1.38;
+  font-weight: 500;
+  color: var(--ink);
+  quotes: none;
+}
+figure.pull-quote blockquote p {
+  margin: 0;
+}
+figure.pull-quote blockquote p:first-child::before {
+  content: "“";
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.35em;
+  line-height: 0;
+  color: var(--navy);
+  margin-right: 0.05em;
+  font-weight: 600;
+}
+figure.pull-quote figcaption {
+  display: block;
+  margin: 0.7rem 0 0;
+  font: 500 0.88rem/1.4 system-ui, -apple-system, sans-serif;
+  color: var(--muted);
+}
+figure.pull-quote figcaption cite {
+  display: inline;
+  font-style: normal;
+  font-weight: 650;
+  color: var(--ink);
+}
+figure.pull-quote figcaption .src {
+  display: inline;
+}
+@media (max-width: 640px) {
+  figure.pull-quote blockquote {
+    font-size: 1.22rem;
+  }
+}
+
+/* Brief elements — added Nov 18, 2026 for the rebuilt Wed. Nov. 18 brief.
+ * Inject into the copied <style> block at publish time (after pull-quote.css).
+ * Uses the site's existing variables (--ink, --muted, --paper, --card, --line,
+ * --accent, --navy, --stat). Do not push a CSS-only change to old pages.
+ */
+.el { margin: 0 0 2.1rem; }
+.el .kicker { font: 700 0.72rem/1.2 system-ui, -apple-system, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.3rem; }
+.el h2.el-head { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.55rem; line-height: 1.2; margin: 0 0 0.75rem; padding-bottom: 0.45rem; border-bottom: 3px solid var(--ink); }
+.el h3.el-sub { font: 700 1.02rem/1.3 system-ui, -apple-system, sans-serif; margin: 1.3rem 0 0.4rem; color: var(--navy); }
+.el p { margin: 0 0 0.9rem; }
+/* Feature (Athletic-style long read) */
+.el-feature .nut { font-size: 1.12rem; line-height: 1.55; border-left: 3px solid var(--accent); padding-left: 0.9rem; }
+.my-take { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: 6px; padding: 0.85rem 1rem 0.2rem; margin: 1rem 0; }
+.my-take .label { font: 800 0.72rem/1 system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy); display: block; margin-bottom: 0.5rem; }
+.ripple { font-size: 0.95rem; background: var(--stat); padding: 0.55rem 0.8rem; border-radius: 6px; }
+/* Scoreboard strip */
+.scoreboard { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.6rem; }
+.scoreboard li { background: var(--navy); color: #fff; border-radius: 8px; padding: 0.65rem 0.8rem; }
+.scoreboard .score { font: 700 0.98rem/1.3 system-ui, sans-serif; display: block; font-variant-numeric: tabular-nums; }
+.scoreboard .sb-note { font-size: 0.82rem; line-height: 1.35; opacity: 0.85; display: block; margin-top: 0.25rem; }
+.scoreboard .sb-note a { color: #fff; text-decoration-color: rgba(255,255,255,0.6); }
+.scoreboard li.pending { background: transparent; color: var(--muted); border: 1px dashed var(--line); }
+/* Rank strip */
+.rank-strip { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.rank-strip li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 0.25rem 0.7rem; font: 600 0.88rem/1.3 system-ui, sans-serif; }
+.rank-strip li b { color: var(--accent); margin-right: 0.25rem; }
+.rank-strip li.out { opacity: 0.6; font-style: italic; }
+/* By the numbers */
+.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
+.numbers li { background: var(--stat); border-top: 4px solid var(--accent); border-radius: 6px; padding: 0.8rem 0.9rem; font-size: 0.92rem; line-height: 1.4; }
+.numbers .big { display: block; font: 800 1.75rem/1.1 "Iowan Old Style", Palatino, Georgia, serif; color: var(--ink); margin-bottom: 0.3rem; font-variant-numeric: tabular-nums; }
+/* Coach-speak rapid fire */
+.coach-speak { list-style: none; margin: 0; padding: 0; }
+.coach-speak li { display: grid; grid-template-columns: 2rem 1fr; gap: 0.4rem; padding: 0.6rem 0; border-bottom: 1px dotted var(--line); }
+.coach-speak .emoji { font-size: 1.35rem; line-height: 1.2; }
+/* Quick hits */
+.quick-hits { margin: 0; padding-left: 1.1rem; }
+.quick-hits li { margin: 0 0 0.45rem; font-size: 0.95rem; }
+/* Saturday's board */
+.board { width: 100%; border-collapse: collapse; font: 0.9rem/1.35 system-ui, sans-serif; }
+.board td { padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.board td.game { font-weight: 700; }
+.board td.line { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--navy); font-weight: 600; }
+/* Watch guide */
+.watch-entry { margin: 0 0 1.2rem; }
+.watch-entry .w1 { font: 800 1rem/1.3 system-ui, sans-serif; margin: 0; }
+.watch-entry .w2 { font: 700 0.9rem/1.3 system-ui, sans-serif; color: var(--accent); margin: 0.1rem 0 0.35rem; }
+/* small pull quote inside other elements (uses figure.pull-quote) */
+.el figure.pull-quote.compact blockquote { font-size: 1.2rem; }
+@media (max-width: 640px) {
+  .el h2.el-head { font-size: 1.32rem; }
+  .board td.line { white-space: normal; }
+}
+
+.scoreboard .score { display: block; }
+.scoreboard .sb-row { display: flex; align-items: center; gap: 6px; padding: 2px 0; }
+.scoreboard .sb-row .tm { flex: 1; min-width: 0; }
+.scoreboard .sb-row .rk { font-size: 0.72rem; font-weight: 600; opacity: 0.75; margin-right: 1px; }
+.scoreboard .sb-row .pts { font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
+.scoreboard .sb-row.lose { font-weight: 500; opacity: 0.72; }
+.scoreboard .logo { width: 22px; height: 22px; object-fit: contain; flex: none;
+  background: #fff; border-radius: 50%; padding: 2px; box-sizing: content-box; }
+.scoreboard .logo-blank { width: 26px; flex: none; }
+
+/* closing mark (added Nov 20, 2026): quotes need both opening and closing double quotes */
+figure.pull-quote blockquote p:last-child::after {
+  content: "”";
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  color: var(--navy);
+  margin-left: 0.03em;
+  font-weight: 600;
+}
+.scoreboard .sb-final { display: block; text-align: right; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; opacity: 0.75; text-transform: uppercase; }
+/* Scoreboard tile with Stat/Takeaway under it (Nov 22, 2026, t355u) */
+.scoreboard.detailed { grid-template-columns: 1fr; gap: 1.3rem; }
+.scoreboard li.has-detail { background: transparent; color: var(--ink); padding: 0; border-radius: 0; }
+.scoreboard .sb-tile { background: var(--navy); color: #fff; border-radius: 8px; padding: 0.65rem 0.8rem; max-width: 420px; }
+.scoreboard .sb-detail p { margin: 0.55rem 0 0; font-size: 0.95rem; line-height: 1.45; }
+.el ul.scoreboard { margin-bottom: 0.9rem; }
+.fact-box{border:1px solid #d7dce5;border-left:4px solid #0b2545;background:#f6f8fb;padding:.8rem 1rem;margin:1rem 0;border-radius:6px}.fact-box .fb-title{font-weight:700;margin:0 0 .4rem}.fact-box ul{margin:0;padding-left:1.1rem}.fact-box li{margin:.25rem 0}
+.watch-entry.also-today ul{margin:.3rem 0 0;padding-left:1.1rem}
+/* Nov 25, 2026 (t448u): Until Saturday-style take headlines (bold question line above each My take box) */
+.el-feature-short > p:has(> strong:only-child) { font: 700 1.25rem/1.3 Georgia, "Times New Roman", serif; margin: 1.6rem 0 0.4rem; }
+.my-take ul.brief { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+.my-take ul.brief li { margin: 0.3rem 0; }
+
+/* Nov 29, 2026: report-card graphic, win-totals table, Stock Report, 5 Things */
+.brief-graphic { margin: 0.85rem 0 1.2rem; }
+.brief-graphic img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: var(--card); }
+.brief-graphic figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+.brief-table-wrap { overflow-x: auto; margin: 0.7rem 0 1.2rem; }
+table.brief-table { width: 100%; border-collapse: collapse; font: 0.92rem/1.4 system-ui, -apple-system, sans-serif; font-variant-numeric: tabular-nums; }
+table.brief-table th, table.brief-table td { padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--line); text-align: left; }
+table.brief-table th { font: 700 0.75rem/1.2 system-ui, sans-serif; letter-spacing: 0.05em; text-transform: uppercase; color: var(--navy); background: var(--stat); }
+table.brief-table td:first-child, table.brief-table th:first-child { text-align: right; width: 3.2rem; }
+.stock-box { border-radius: 8px; padding: 0.75rem 0.95rem 0.35rem; margin: 0.7rem 0 1.1rem; border: 1px solid var(--line); }
+.stock-box.stock-up { background: #eef8f0; border-left: 4px solid #1a7f37; }
+.stock-box.stock-down { background: #fceeee; border-left: 4px solid #b42318; }
+.stock-box .stock-label { font: 800 1rem/1.2 system-ui, sans-serif; margin: 0 0 0.45rem; color: var(--ink); }
+.stock-box ul { margin: 0 0 0.45rem; padding-left: 1.15rem; }
+.stock-box li { margin: 0 0 0.55rem; }
+h3.things-head { font: 800 1.12rem/1.25 system-ui, -apple-system, sans-serif; margin: 1.45rem 0 0.65rem; padding: 0.5rem 0.75rem; border-radius: 6px; }
+h3.things-head.liked { color: #0f5132; background: #e8f6ec; border-left: 4px solid #1a7f37; }
+h3.things-head.disliked { color: #842029; background: #fce8e8; border-left: 4px solid #b42318; }
+ol.things-list { list-style: none; margin: 0; padding: 0; }
+ol.things-list li { display: grid; grid-template-columns: 3.1rem 1fr; gap: 0.55rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.85rem; margin: 0 0 0.55rem; }
+ol.things-list.liked li { border-left: 4px solid #1a7f37; }
+ol.things-list.disliked li { border-left: 4px solid #b42318; }
+.things-mark { font: 800 0.95rem/1.2 system-ui, sans-serif; color: var(--navy); }
+ul.things-bonus { margin: 0.15rem 0 1rem; padding: 0; list-style: none; }
+ul.things-bonus li { background: var(--stat); border: 1px dashed var(--line); border-radius: 8px; padding: 0.65rem 0.85rem; margin: 0 0 0.45rem; }
+@media (max-width: 640px) {
+  ol.things-list li { grid-template-columns: 2.6rem 1fr; padding: 0.6rem 0.7rem; }
+  h3.things-head { font-size: 1.02rem; }
+}
+
+/* Dec 1, 2026 (t675u): Wake Up SEC breakfast dividers, school-color header bars, Two-a-Days labels. */
+.el p.wu-div { text-align: center; color: var(--accent); letter-spacing: 0.08em; margin: 1.5rem 0 1.15rem; font-size: 0.95rem; line-height: 1; }
+.el h3.el-sub.school-bar { border-left: 6px solid var(--school, var(--accent)); padding-left: 0.75rem; margin-top: 1.5rem; }
+.el h3.school-alabama { --school: #9E1B32; }
+.el h3.school-arkansas { --school: #9D2235; }
+.el h3.school-auburn { --school: #0C2340; }
+.el h3.school-florida { --school: #0021A5; }
+.el h3.school-georgia { --school: #BA0C2F; }
+.el h3.school-kentucky { --school: #0033A0; }
+.el h3.school-lsu { --school: #461D7C; }
+.el h3.school-olemiss { --school: #CE1126; }
+.el h3.school-mississippistate { --school: #660000; }
+.el h3.school-missouri { --school: #F1B82D; }
+.el h3.school-oklahoma { --school: #841617; }
+.el h3.school-southcarolina { --school: #73000A; }
+.el h3.school-tennessee { --school: #FF8200; }
+.el h3.school-texas { --school: #BF5700; }
+.el h3.school-texasam { --school: #500000; }
+.el h3.school-vanderbilt { --school: #CFAE70; }
+.el h3.school-tcu { --school: #4D1979; }
+.el p.tad-label { font: 800 0.78rem/1.2 system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy); margin: 1.15rem 0 0.35rem; }
+.el ul.tad-bullets { list-style: none; padding-left: 0; margin: 0.35rem 0 0.8rem; }
+.el ul.tad-bullets li { position: relative; padding-left: 1.15rem; margin: 0.4rem 0; }
+.el ul.tad-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+/* Dec 3, 2026 (t743u): indented sub-bullets under numbered takeaways; 🏀 divider */
+.el ul.tad-bullets.tad-indent { margin: 0.3rem 0 0.9rem 1.75rem; }
+.el ul.tad-bullets.tad-indent li { font-size: 0.97em; }
+.el p.wu-div.wu-ball { font-size: 0.9rem; margin: 1.1rem 0 1rem; opacity: 0.85; }
+
+/* Dec 6, 2026 (t822u): numbered lists render as lists, with card layout when items have a bold headline */
+ol.ranked-list { list-style: none; margin: 0 0 1rem; padding: 0; }
+ol.ranked-list li { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.55rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.85rem; margin: 0 0 0.55rem; }
+ol.ranked-list .ranked-num { font: 800 1.15rem/1.2 system-ui, sans-serif; color: var(--navy); }
+ol.ranked-list .ranked-head { font: 700 1.02rem/1.3 system-ui, sans-serif; margin: 0 0 0.28rem; }
+ol.ranked-list .ranked-body { margin: 0; font-size: 0.98rem; line-height: 1.45; }
+ol.brief { margin: 0 0 1rem; padding-left: 1.4rem; }
+ol.brief li { margin: 0 0 0.55rem; }
+@media (max-width: 640px) {
+  ol.ranked-list li { grid-template-columns: 1.8rem 1fr; padding: 0.6rem 0.7rem; }
+}
+
+/* Dec 12, 2026 (pt915u): two-column comparison cards for scheme breakdowns */
+.vs-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0.8rem 0 0.6rem; }
+.vs-col { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 8px; padding: 0.7rem 0.85rem 0.3rem; }
+.vs-col.vs-b { border-top-color: var(--accent); }
+.vs-col .vs-name { font: 800 0.82rem/1.25 system-ui, -apple-system, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin: 0 0 0.5rem; }
+.vs-col.vs-b .vs-name { color: var(--accent-ink); }
+.vs-col ul { list-style: none; margin: 0; padding: 0; }
+.vs-col li { padding: 0.45rem 0; border-top: 1px dotted var(--line); font-size: 0.92rem; line-height: 1.4; }
+.vs-col .vs-label { display: block; font: 700 0.7rem/1.2 system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.15rem; }
+.vs-note { font-size: 0.85rem; color: var(--muted); margin: 0 0 1.1rem; }
+@media (max-width: 640px) {
+  .vs-compare { grid-template-columns: 1fr; gap: 0.6rem; }
+}
+
+/* Dec 19, 2026 (pt1092u): top CFP First Round schedule table only. The shared .brief-table first column
+   is a narrow right-aligned rank column; widen and left-align the game column here. */
+table.brief-table.cfp-sched { table-layout: fixed; }
+table.brief-table.cfp-sched td:first-child, table.brief-table.cfp-sched th:first-child { text-align: left; width: 58%; min-width: 11rem; }
+table.brief-table.cfp-sched td:nth-child(2), table.brief-table.cfp-sched th:nth-child(2) { width: 20%; white-space: nowrap; }
+table.brief-table.cfp-sched td:nth-child(3), table.brief-table.cfp-sched th:nth-child(3) { width: 22%; }
+ul.brief li > ul.brief.sub { margin: 0.35rem 0 0; }
+
+/* Own-text pull quotes (added Dec 19, 2026): a pull quote that is Wake Up SEC's own text, with no
+   speaker, gets class "own": no quotation marks and no attribution line. Attributed quotes keep both. */
+figure.pull-quote.own blockquote p:first-child::before,
+figure.pull-quote.own blockquote p:last-child::after {
+  content: none;
+}
+</style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to brief</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand"><a class="home-link" href="../index.html">Wake Up SEC</a></p>
+      <h1>Daily Brief</h1>
+      <p class="date">Saturday, Dec 26, 2026</p>
+      <nav class="archive" aria-label="Archive">
+        <h2>Archive</h2>
+        <ul>
+          <li class="current" aria-current="page"><a href="2026-12-26.html">Saturday, Dec 26, 2026</a></li>
+          <li><a href="2026-12-25.html">Friday, Dec 25, 2026</a></li>
+          <li><a href="2026-12-24.html">Thursday, Dec 24, 2026</a></li>
+          <li><a href="2026-12-23.html">Wednesday, Dec 23, 2026</a></li>
+          <li><a href="2026-12-22.html">Tuesday, Dec 22, 2026</a></li>
+          <li><a href="../archive.html">All briefs</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap">
+
+<nav class="toc" aria-label="On this page">
+  <p>On this page</p>
+  <ol>
+    <li><a href="#ten-sec-bowls-one-set-of-picks">🏈 BOWL WEEK: Ten SEC bowls, one set of picks</a></li>
+    <li><a href="#alabama-holds-the-line">🐘 RETENTION LINE: Alabama holds the line</a></li>
+    <li><a href="#the-qb-shoppers">🎯 QB MARKET: The QB shoppers</a></li>
+    <li><a href="#auburn-s-shopping-list">🐅 HEARD ON THE BEAT: Auburn's shopping list</a></li>
+    <li><a href="#what-they-said">🎙️ WHAT THEY SAID</a></li>
+    <li><a href="#who-s-staying-and-going">🔄 ROSTER CHECK: Who's staying and going</a></li>
+    <li><a href="#signees-and-targets">🧢 THE PIPELINE: Signees and targets</a></li>
+    <li><a href="#the-sec-showed-up">🎄 CHRISTMAS DAY PROS: The SEC showed up</a></li>
+    <li><a href="#by-the-numbers">📊 BY THE NUMBERS</a></li>
+    <li><a href="#a-day-off-for-the-sec">📺 WATCH GUIDE: A day off for the SEC</a></li>
+    <li><a href="#one-more-read">📚 ONE MORE READ</a></li>
+    <li><a href="#see-you-tomorrow">See you tomorrow</a></li>
+  </ol>
+</nav>
+
+<main id="main">
+<p class="note"><strong>On the menu:</strong> 🏈 Ten SEC bowls and ESPN's picks · 🐘 Alabama's retention line · 🎯 The QB shoppers · 🐅 Auburn's shopping list · 🎙️ What they said · 🔄 Roster check · 🎄 Christmas Day pros</p>
+<section class="el el-lead" id="lead">
+<ul class="brief"><li>🏈 <strong>Bowl week is here:</strong> No SEC games today but <a href="#ten-sec-bowls-one-set-of-picks"><strong>10 SEC bowl games remain</strong></a> starting Tuesday in Birmingham.</li><li>🐘 <strong>A line in the sand:</strong> <a href="#alabama-holds-the-line"><strong>Alabama declined to pay up to keep CB Dijon Lee Jr.</strong></a> and there's a good case it got that right.</li><li>🎯 <strong>Nine days to the portal:</strong> <a href="#the-qb-shoppers"><strong>Oklahoma, Ole Miss and Texas A&amp;M are shopping for quarterbacks</strong></a> before the Jan. 4 opening.</li></ul>
+<p class="wu-div">☕ ━━━━━━━━ ☕</p>
+</section>
+<section class="el el-feature" id="ten-sec-bowls-one-set-of-picks">
+<p class="kicker">🏈 BOWL WEEK</p><h2 class="el-head">Ten SEC bowls, one set of picks</h2>
+<p class="nut">The SEC <a href="https://x.com/Brett_McMurphy/status/2136457936709054930" target="_blank" rel="noopener noreferrer"><strong>entered Christmas 2-1 in bowl games</strong></a>. Now comes the bulk of the work.</p>
+<p>ESPN's Adam Rittenberg <a href="https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions" target="_blank" rel="noopener noreferrer"><strong>picked a score for every bowl</strong></a>. Here's how the <a href="https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/" target="_blank" rel="noopener noreferrer"><strong>remaining SEC schedule</strong></a> lines up with his calls. All times Eastern.</p>
+<p><strong>Tuesday, Dec. 29</strong></p>
+<ul class="brief"><li>🐔 <strong>Birmingham Bowl:</strong> South Carolina vs. East Carolina, 2 p.m. on ESPN. <strong>Pick: South Carolina 33-21.</strong></li></ul>
+<p><strong>Wednesday, Dec. 30</strong></p>
+<ul class="brief"><li>🦅 <strong>Gator Bowl:</strong> Auburn vs. Louisville, 11:30 a.m. on ESPN. <strong>Pick: Louisville 28-24.</strong></li><li>🐱 <strong>Music City Bowl:</strong> Kentucky vs. Penn State, 3 p.m. on ESPN. <strong>Pick: Kentucky 28-20.</strong></li></ul>
+<p><strong>Thursday, Dec. 31</strong></p>
+<ul class="brief"><li>🐊 <strong>ReliaQuest Bowl:</strong> Florida vs. Nebraska, noon on ESPN. <strong>Pick: Florida 23-18.</strong></li><li>🦈 <strong>Las Vegas Bowl:</strong> Ole Miss vs. USC, 3:45 p.m. on ESPN. <strong>Pick: USC 37-33.</strong></li><li>🐯 <strong>Texas Bowl:</strong> Missouri vs. Baylor, 7:30 p.m. on ESPN. <strong>Pick: Baylor 28-26.</strong></li></ul>
+<p><strong>Friday, Jan. 1</strong></p>
+<ul class="brief"><li>🐶 <strong>Peach Bowl:</strong> Georgia vs. BYU, 4 p.m. on ABC/ESPN. His bracket had Indiana here so there's no Georgia-BYU pick.</li><li>🩹 <strong>Georgia injury watch:</strong> <strong>RB Nate Frazier</strong> is <a href="https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/26/georgia-football-nate-frazier-injury-update-peach-bowl/93367583007/" target="_blank" rel="noopener noreferrer"><strong>trending up from his ankle injury</strong></a> and Kirby Smart said Monday he's "doing great."</li><li>🤘 <strong>Rose Bowl:</strong> Texas vs. Wake Forest, 8 p.m. on ABC/ESPN. <strong>Pick: Wake Forest 28-27.</strong></li></ul>
+<p><strong>Saturday, Jan. 2</strong></p>
+<ul class="brief"><li>🔴 <strong>Citrus Bowl:</strong> Oklahoma vs. Wisconsin, noon on ABC. <strong>Pick: Oklahoma 23-20.</strong></li><li>🐯 <strong>Liberty Bowl:</strong> LSU vs. Iowa State, 7:30 p.m. on ABC. <strong>Pick: Iowa State 32-31.</strong></li></ul>
+<figure class="pull-quote compact own"><blockquote><p>Outside the Playoff the picks have the SEC going 4-4. All four losses come by 4 points or fewer.</p></blockquote></figure>
+</section>
+<section class="el el-feature" id="alabama-holds-the-line">
+<p class="kicker">🐘 RETENTION LINE</p><h2 class="el-head">Alabama holds the line</h2>
+<p class="nut"><strong>CB Dijon Lee Jr.</strong> <a href="https://www.on3.com/news/alabama-cb-dijon-lee-plans-to-enter-ncaa-transfer-portal/" target="_blank" rel="noopener noreferrer"><strong>plans to enter the portal</strong></a> and some Alabama fans want to know why the Tide didn't simply pay him.</p>
+<p>BamaOnLine's <strong>Clint Lamb</strong> <a href="https://x.com/ClintRLamb/status/2136501425446220019" target="_blank" rel="noopener noreferrer"><strong>argued the staff made a reasonable offer and was right to stand on it</strong></a>. His case:</p>
+<ul class="brief"><li>📉 <strong>The tape:</strong> Lee's camp reportedly pushed for a raise but Lamb wrote he hadn't played well enough to earn one.</li><li>🧮 <strong>The locker room:</strong> Every other player who struggled and didn't ask for more money is watching.</li></ul>
+<figure class="pull-quote compact"><blockquote><p>There are worse alternatives than losing a struggling, but wildly talented player. For example, setting the precedent of overpaying guys just for the sake of saying you retained him.</p></blockquote><figcaption>— Clint Lamb, <a href="https://x.com/ClintRLamb/status/2136501425446220019" target="_blank" rel="noopener noreferrer">BamaOnLine, on X</a>, Fri. Dec. 25</figcaption></figure>
+<p><strong>Analysis.</strong> Retention math now works like a salary cap even where the money runs deep. <strong>A raise for one underperformer resets the price for the whole room.</strong> The risk is obvious: Lee could develop somewhere else and Alabama would hear about it for years.</p>
+</section>
+<section class="el el-feature" id="the-qb-shoppers">
+<p class="kicker">🎯 QB MARKET</p><h2 class="el-head">The QB shoppers</h2>
+<p class="nut">The portal opens Jan. 4 and the buyers are lining up.</p>
+<ul class="brief"><li>💰 <strong>The list:</strong> On3's Pete Nakos <a href="https://x.com/On3/status/2136605050676097397" target="_blank" rel="noopener noreferrer"><strong>counts Oklahoma and Texas A&amp;M among 10 programs expected to buy a quarterback</strong></a>.</li><li>🔴 <strong>Oklahoma:</strong> <strong>John Mateer</strong> is out of eligibility and backup <strong>Bowe Bentley</strong> <a href="https://www.saturdaydownsouth.com/news/college-football/sec-transfer-portal-wishlist-the-most-glaring-need-for-each-team-part-2/" target="_blank" rel="noopener noreferrer"><strong>hasn't proven himself yet</strong></a>.</li><li>🦈 <strong>Ole Miss:</strong> <strong>Trinidad Chambliss</strong> is headed to the NFL and Saturday Down South sees <strong>Deuce Knight</strong> as <a href="https://www.saturdaydownsouth.com/news/college-football/sec-transfer-portal-wishlist-the-most-glaring-need-for-each-team-part-2/" target="_blank" rel="noopener noreferrer"><strong>the lone quarterback of consequence left</strong></a>.</li><li>👍 <strong>Texas A&amp;M:</strong> <strong>Marcel Reed</strong> hadn't entered the portal as of Christmas Day but it's <a href="https://www.saturdaydownsouth.com/news/college-football/sec-transfer-portal-wishlist-the-most-glaring-need-for-each-team-part-2/" target="_blank" rel="noopener noreferrer"><strong>hard to picture the Aggies running it back with him</strong></a>.</li><li>🐯 <strong>Missouri:</strong> The Tigers figure to <a href="https://www.saturdaydownsouth.com/news/college-football/sec-transfer-portal-wishlist-the-most-glaring-need-for-each-team-part-2/" target="_blank" rel="noopener noreferrer"><strong>add competition for longtime backup Matt Zollers</strong></a>.</li></ul>
+<p><strong>One name to watch:</strong> Alabama's <strong>Austin Mack</strong> <a href="https://www.on3.com/news/top-10-ncaa-transfer-portal-qbs-dec-25/" target="_blank" rel="noopener noreferrer"><strong>sits at No. 9 in On3's portal quarterback rankings</strong></a> after <strong>Keelon Russell</strong> kept the starting job.</p>
+</section>
+<section class="el el-feature" id="auburn-s-shopping-list">
+<p class="kicker">🐅 HEARD ON THE BEAT</p><h2 class="el-head">Auburn's shopping list</h2>
+<p class="nut">Auburn Live's <strong>Cole Pinkston</strong> covered waivers, targets and the quarterback ceiling on the <a href="https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/f39d0f1d-b50e-407d-8222-5801f55afa23/episodes/1aab7746-e65c-43bb-b870-dc85f33fac20/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=f39d0f1d-b50e-407d-8222-5801f55afa23&amp;awEpisodeId=1aab7746-e65c-43bb-b870-dc85f33fac20&amp;feed=5j_Zo0MI" target="_blank" rel="noopener noreferrer"><strong>latest Auburn Live Show</strong></a>.</p>
+<ul class="brief"><li>⏳ <strong>Waivers:</strong> He puts the odds low on <strong>QB Byrum Brown</strong> or <strong>DL Cody Sigler</strong> returning. "I really don't see either one of them coming back." Decisions should land before Jan. 4.</li><li>🛒 <strong>The budget:</strong> With much of the roster already retained he expects Auburn <a href="https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/f39d0f1d-b50e-407d-8222-5801f55afa23/episodes/1aab7746-e65c-43bb-b870-dc85f33fac20/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=f39d0f1d-b50e-407d-8222-5801f55afa23&amp;awEpisodeId=1aab7746-e65c-43bb-b870-dc85f33fac20&amp;feed=5j_Zo0MI" target="_blank" rel="noopener noreferrer"><strong>to go "big game hunting"</strong></a> at corner and on both lines.</li><li>🎯 <strong>Names on his radar:</strong> Maryland <strong>EDGE Zion Elee</strong> and Alabama's <strong>Dijon Lee Jr.</strong></li><li>🚀 <strong>The ceiling:</strong> Pinkston argued <strong>Tristan Ti'a</strong>'s arm and quick release could unlock <strong>Alex Golesh</strong>'s vertical passing game in a way Brown's careful style didn't.</li></ul>
+</section>
+<section class="el el-pull-quotes" id="what-they-said">
+<h2 class="el-head">🎙️ WHAT THEY SAID</h2>
+<figure class="pull-quote"><blockquote><p>Most people say I run very violent and angry, like somebody stole something from me or somebody stole something from my mom.</p></blockquote><figcaption>— Texas freshman RB Derrek Cooper, <a href="https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/71a57b1d-fcea-4b4a-86c2-4df803657217/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&amp;awEpisodeId=71a57b1d-fcea-4b4a-86c2-4df803657217&amp;feed=oflDcJp_" target="_blank" rel="noopener noreferrer">On Texas Football</a>, before the Rose Bowl</figcaption></figure>
+<figure class="pull-quote"><blockquote><p>Start with not looking at it. That helps. And just keeping the main thing the main thing.</p></blockquote><figcaption>— Texas QB Arch Manning on shutting out outside noise, <a href="https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/71a57b1d-fcea-4b4a-86c2-4df803657217/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&amp;awEpisodeId=71a57b1d-fcea-4b4a-86c2-4df803657217&amp;feed=oflDcJp_" target="_blank" rel="noopener noreferrer">On Texas Football</a></figcaption></figure>
+</section>
+<section class="el el-quick-hits" id="who-s-staying-and-going">
+<p class="kicker">🔄 ROSTER CHECK</p><h2 class="el-head">Who's staying and going</h2>
+<ul class="quick-hits"><li>👍 <strong>Texas A&amp;M:</strong> <strong>OT Avery Morcho</strong> <a href="https://x.com/GigEm247/status/2136568987463061647" target="_blank" rel="noopener noreferrer"><strong>will return for 2027</strong></a> and <strong>OL Sam Roseborough</strong> <a href="https://x.com/TexAgs/status/2136571355025871182" target="_blank" rel="noopener noreferrer"><strong>is coming back too</strong></a>.</li><li>🦈 <strong>Ole Miss:</strong> <strong>DL Carmelow Reed</strong> <a href="https://x.com/BradLoganTOC/status/2136244408664145984" target="_blank" rel="noopener noreferrer"><strong>re-signed</strong></a> and <strong>DB Iverson McCoy</strong> <a href="https://x.com/BradLoganTOC/status/2136244814186192936" target="_blank" rel="noopener noreferrer"><strong>did too</strong></a>.</li><li>🐯 <strong>Missouri:</strong> <strong>Sophomore Elijah Dotson</strong> (56 tackles) <a href="https://x.com/PowerMizzoucom/status/2136537330420998377" target="_blank" rel="noopener noreferrer"><strong>is re-signing</strong></a>, per PowerMizzou.</li><li>🚪 <strong>LSU:</strong> <strong>OL Ja'Mard Jones</strong> <a href="https://x.com/LSUReport/status/2136568605345026157" target="_blank" rel="noopener noreferrer"><strong>plans to enter the portal</strong></a> after playing two offensive snaps.</li><li>🏐 <strong>Texas A&amp;M volleyball:</strong> The Aggies <a href="https://x.com/TexAgs/status/2136511154121830907" target="_blank" rel="noopener noreferrer"><strong>have three new additions</strong></a> in Hannah Parant, Ayden Ames and Maya Ogbogu.</li></ul>
+</section>
+<section class="el el-quick-hits" id="signees-and-targets">
+<p class="kicker">🧢 THE PIPELINE</p><h2 class="el-head">Signees and targets</h2>
+<ul class="quick-hits"><li>🤘 <strong>Texas:</strong> Five-star 2027 <strong>OL Ismael Camara</strong> <a href="https://claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/441/injector.simplecastaudio.com/985468fe-1f6f-430c-8eb4-17f8ca8c6046/episodes/cc2bcba0-35f2-4ac5-81bd-3b8cef639995/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=985468fe-1f6f-430c-8eb4-17f8ca8c6046&amp;awEpisodeId=cc2bcba0-35f2-4ac5-81bd-3b8cef639995&amp;feed=oflDcJp_" target="_blank" rel="noopener noreferrer"><strong>finished his coursework on time and targets a Jan. 16-22 arrival</strong></a>. He won't formally sign so nothing binds him until he's on campus.</li><li>🐊 <strong>Florida QB:</strong> Signee <strong>Davin Davidson</strong> is days from enrolling and <strong>Jon Sumrall</strong> <a href="https://www.on3.com/teams/florida-gators/news/jon-sumrall-explains-what-stood-out-about-florida-qb-signee-davin-davidson/" target="_blank" rel="noopener noreferrer"><strong>called what he saw "eye opening"</strong></a>.</li><li>🐊 <strong>Florida DE:</strong> The Gators <a href="https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/4e90f643-1af4-46f0-95d6-6183e0a87ef2/episodes/b45d6986-d1d8-49bd-9cce-a1d47f783f1d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=4e90f643-1af4-46f0-95d6-6183e0a87ef2&amp;awEpisodeId=b45d6986-d1d8-49bd-9cce-a1d47f783f1d&amp;feed=xAayO76o" target="_blank" rel="noopener noreferrer"><strong>plan to add a transfer end regardless</strong></a>, which raises the stakes for <strong>Kamran James</strong> and <strong>LJ McCray</strong> in bowl practice. <strong>Duke Clark</strong> also gets a shot at RB1 without <strong>Jadan Baugh</strong>.</li><li>🏃 <strong>2028:</strong> Four-star <strong>RB Zachary Belyeu</strong> <a href="https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-lands-in-the-top-eight-for-coveted-running-back-out-of-georgia/" target="_blank" rel="noopener noreferrer"><strong>put South Carolina, Tennessee and Texas in his top eight</strong></a>.</li></ul>
+</section>
+<section class="el el-feature" id="the-sec-showed-up">
+<p class="kicker">🎄 CHRISTMAS DAY PROS</p><h2 class="el-head">The SEC showed up</h2>
+<ul class="brief"><li>🐶 <strong>D'Andre Swift:</strong> The former Georgia back scored twice as the Bears beat the Packers 21-19. His 14th rushing TD <a href="https://www.saturdaydownsouth.com/news/college-football/former-georgia-rb-dandre-swift-ties-chicago-bears-franchise-record-vs-packers/" target="_blank" rel="noopener noreferrer"><strong>tied Walter Payton and Gale Sayers for the team's single-season record</strong></a>.</li><li>🔔 <strong>Jeffery Simmons:</strong> The former Mississippi State star <a href="https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/25/bears-packers-studs-duds-christmas-win/93379201007/" target="_blank" rel="noopener noreferrer"><strong>led Chicago with nine tackles and added a sack</strong></a>.</li><li>🤘 <strong>Matthew Golden:</strong> The ex-Texas receiver <a href="https://www.packers.com/news/in-game-updates-week-16-bears-2026" target="_blank" rel="noopener noreferrer"><strong>caught four passes for 65 yards and a TD</strong></a> for Green Bay.</li><li>🩹 <strong>Bijan Robinson:</strong> Atlanta's former Texas star <a href="https://www.saturdaydownsouth.com/news/college-football/former-texas-rb-bijan-robinson-ruled-out-for-sunday-vs-bucs/" target="_blank" rel="noopener noreferrer"><strong>is out Sunday with a knee injury</strong></a>.</li></ul>
+</section>
+<section class="el el-numbers" id="by-the-numbers">
+<h2 class="el-head">📊 BY THE NUMBERS</h2>
+<ul class="numbers"><li><span class="big">75</span>Receiving yards LSU's <strong>Jackson Harris</strong> needs for <a href="https://www.si.com/college/lsu/football/jackson-harris-is-75-yards-from-giving-lsu-liberty-bowl-milestone" target="_blank" rel="noopener noreferrer"><strong>a 1,000-yard season</strong></a>. One more TD also gives him 10.</li><li><span class="big">A+</span>Florida's grade for <a href="https://www.saturdaydownsouth.com/news/college-football/grading-every-sec-football-teams-christmas-tweet-2026/" target="_blank" rel="noopener noreferrer"><strong>its Christmas tweet starring Albert as Santa</strong></a>. LSU drew the only C.</li></ul>
+</section>
+<section class="el el-watch-guide" id="a-day-off-for-the-sec">
+<p class="kicker">📺 WATCH GUIDE</p><h2 class="el-head">A day off for the SEC</h2>
+<p>No SEC team played on Christmas and none plays today. A few of the next games up:</p>
+<div class="watch-entry"><p class="w1">🏀 Women's hoops: Alcorn State at LSU</p><p class="w2">Sunday, 3 p.m. ET on SEC Network+</p><p>The Tigers are part of a <a href="https://www.espn.com/womens-college-basketball/schedule/_/date/20261227" target="_blank" rel="noopener noreferrer"><strong>two-game SEC Sunday</strong></a>.</p></div>
+<div class="watch-entry"><p class="w1">🏀 Women's hoops: Mississippi Valley State at Ole Miss</p><p class="w2">Sunday, 3 p.m. ET on SEC Network+</p><p>The Rebels <a href="https://www.espn.com/womens-college-basketball/schedule/_/date/20261227" target="_blank" rel="noopener noreferrer"><strong>return from the holiday at the same hour</strong></a>.</p></div>
+<div class="watch-entry"><p class="w1">🏀 Men's hoops: Gardner-Webb at Kentucky</p><p class="w2">Monday, 7 p.m. ET on SEC Network</p><p>The Wildcats headline <a href="https://www.espn.com/mens-college-basketball/schedule/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>Monday's SEC men's slate</strong></a>.</p></div>
+</section>
+<section class="el el-reads" id="one-more-read">
+<h2 class="el-head">📚 ONE MORE READ</h2>
+<ul class="brief"><li><strong>Chris Cole's other job:</strong> The AP's roundup covers how Georgia's <strong>Butkus and Bednarik winner</strong> <a href="https://lasvegassun.com/news/2026/dec/26/here-is-the-latest-sec-sports-news-from-the-associ/" target="_blank" rel="noopener noreferrer"><strong>juggles stardom with a biology major</strong></a>, three-hour labs and all.</li></ul>
+</section>
+<section class="el el-closer" id="see-you-tomorrow">
+<h2 class="el-head">See you tomorrow</h2>
+<p>Enjoy the leftovers. SEC football returns Tuesday in Birmingham.</p>
+</section>
+</main>
+
+    <p class="back-top"><a href="#top">Back to top</a></p>
+    <footer class="site-footer">
+      <p class="follow-cta"><a href="https://x.com/wakeupSEC" target="_blank" rel="noopener noreferrer">Follow @wakeupSEC on X</a> for the daily SEC brief.</p>
+      <p class="tip-jar">Enjoy the brief? <a href="https://buymeacoffee.com/wakeupsec" target="_blank" rel="noopener noreferrer">Buy me a coffee ☕</a></p>
+      <p>Wake Up SEC</p>
+    </footer>
+  </div>
+<script data-goatcounter="https://wakeupsec.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
