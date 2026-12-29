@@ -160,6 +160,8 @@ ul.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px
 ul.numbers li { background: var(--pine); color: var(--cream); border-radius: 12px; padding: 18px 18px 16px; font-size: 0.96rem; line-height: 1.5; }
 ul.numbers li a { color: var(--sunrise); text-decoration-color: var(--gold); }
 ul.numbers .big { display: block; font: 700 2.8rem/1 var(--serif); color: var(--gold); margin-bottom: 8px; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+/* Dec 29, 2026 (t1376u): text tiles like matchups get a smaller headline */
+ul.numbers .big.long { font-size: 1.35rem; line-height: 1.2; letter-spacing: 0; margin-bottom: 6px; }
 
 /* ---------- Matchup cards (On Today's Menu, Bowl Scorecard) ---------- */
 .match-grid { display: grid; gap: 10px; margin: 0 0 14px; }
