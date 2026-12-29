@@ -362,7 +362,7 @@ ul.scoreboard .sb-more-icon {
 }
 ul.scoreboard .sb-more-icon::before { content: "+"; }
 ul.scoreboard .sb-more[open] > summary .sb-more-icon { background: var(--gold); color: var(--pine); }
-ul.scoreboard .sb-more[open] > summary .sb-more-icon::before { content: "\−"; }
+ul.scoreboard .sb-more[open] > summary .sb-more-icon::before { content: "−"; }
 ul.scoreboard .sb-more > summary:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 0; }
 ul.scoreboard .sb-more-body {
   margin: 2px 0 8px;
