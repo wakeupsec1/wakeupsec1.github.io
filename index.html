@@ -3,665 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monday, Dec. 28, 2026 · Wake Up SEC Daily Brief</title>
-  <meta name="description" content="🐯 Stoops to Columbia: Former Kentucky coach Mark Stoops is Missouri&#x27;s new defensive coordinator after a year as a Texas analyst. 🦅 All in on the bowl:...">
-  <style>
-:root {
-  --ink: #161513;
-  --muted: #5c574e;
-  --paper: #f4efe6;
-  --card: #fffcf7;
-  --line: #ddd4c6;
-  --accent: #8a1538;
-  --accent-ink: #6e102c;
-  --navy: #10243e;
-  --stat: #f7f0e6;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 18px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-}
-.skip {
-  position: absolute;
-  left: -999px;
-  top: 0;
-}
-.skip:focus {
-  left: 12px;
-  top: 12px;
-  z-index: 10;
-  background: #fff;
-  padding: 8px 12px;
-}
-.wrap {
-  max-width: 42rem;
-  margin: 0 auto;
-  padding: 0 1.15rem 3rem;
-}
-.site-header {
-  background: var(--navy);
-  color: #f7f1e8;
-  padding: 1.35rem 0 1.5rem;
-  margin-bottom: 1.4rem;
-}
-.site-header .wrap { padding-bottom: 0; }
-.brand {
-  margin: 0 0 0.2rem;
-  font: 600 0.78rem/1.2 system-ui, -apple-system, sans-serif;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #e4d4b8;
-}
-.site-header h1 {
-  margin: 0;
-  font-size: 2rem;
-  line-height: 1.15;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-.date {
-  margin: 0.45rem 0 0;
-  font: 500 0.95rem/1.3 system-ui, -apple-system, sans-serif;
-  color: #d7cbb6;
-}
-.dek {
-  margin: 1rem 0 0;
-  font-size: 1.05rem;
-  line-height: 1.5;
-  color: #f3eee6;
-}
-.archive {
-  margin-top: 1.15rem;
-  padding-top: 0.9rem;
-  border-top: 1px solid rgba(255,255,255,0.18);
-  font-family: system-ui, -apple-system, sans-serif;
-  font-size: 0.88rem;
-}
-.archive h2 {
-  margin: 0 0 0.35rem;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #d7cbb6;
-  font-weight: 650;
-}
-.archive ul { margin: 0; padding: 0; list-style: none; }
-.archive a { color: #f3eee6; }
-.archive .current { font-weight: 650; }
-.toc {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 0.95rem 1.1rem 1.05rem;
-  margin: 0 0 1.6rem;
-}
-.toc p {
-  margin: 0 0 0.45rem;
-  font: 650 0.72rem/1.2 system-ui, -apple-system, sans-serif;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.toc ol {
-  margin: 0;
-  padding: 0 0 0 1.2rem;
-}
-.toc li { margin: 0.15rem 0; }
-.toc a { color: var(--accent-ink); }
-a { color: var(--accent); }
-a:hover { color: var(--accent-ink); }
-h2, h3, h4 {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  letter-spacing: -0.02em;
-  line-height: 1.25;
-}
-section.block {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 1.15rem 1.15rem 0.35rem;
-  margin: 0 0 1.15rem;
-}
-section.block > h2 {
-  margin: 0 0 0.7rem;
-  padding-bottom: 0.55rem;
-  border-bottom: 2px solid var(--navy);
-  font-size: 1.28rem;
-}
-.story {
-  margin: 0 0 1.15rem;
-  padding: 0 0 0.15rem;
-  border-top: 1px solid var(--line);
-}
-.story:first-of-type { border-top: 0; }
-.kicker {
-  margin: 0.9rem 0 0.15rem;
-  font: 650 0.72rem/1.2 system-ui, -apple-system, sans-serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-.story h3, .sub h3 {
-  margin: 0 0 0.2rem;
-  font-size: 1.08rem;
-}
-.caption {
-  margin: 0 0 0.55rem;
-  color: var(--muted);
-  font-style: italic;
-}
-p { margin: 0 0 0.75rem; }
-.sources a { font-family: system-ui, -apple-system, sans-serif; font-size: 0.92em; }
-blockquote {
-  margin: 0 0 0.35rem;
-  padding: 0.15rem 0 0.15rem 0.9rem;
-  border-left: 3px solid var(--navy);
-  font-size: 1.05rem;
-}
-blockquote cite {
-  display: block;
-  margin-top: 0.35rem;
-  font: 500 0.82rem/1.35 system-ui, -apple-system, sans-serif;
-  font-style: normal;
-  color: var(--muted);
-}
-.cite-link { margin: 0 0 1rem; font-size: 0.95rem; }
-.metrics {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
-  gap: 0.65rem;
-  margin: 0 0 1rem;
-}
-.metric {
-  background: var(--stat);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 0.7rem 0.75rem 0.8rem;
-}
-.metric .value {
-  display: block;
-  font: 700 1.35rem/1.1 system-ui, -apple-system, sans-serif;
-  color: var(--navy);
-}
-.metric .label, .metric .detail {
-  display: block;
-  margin-top: 0.28rem;
-  font: 0.78rem/1.35 system-ui, -apple-system, sans-serif;
-  color: var(--muted);
-}
-ul.brief, ol.brief {
-  margin: 0 0 0.9rem;
-  padding: 0 0 0 1.15rem;
-}
-ul.brief li, ol.brief li { margin: 0 0 0.7rem; }
-.table-wrap { overflow-x: auto; margin: 0 0 0.95rem; }
-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-family: system-ui, -apple-system, sans-serif;
-  font-size: 0.92rem;
-}
-th, td {
-  text-align: left;
-  padding: 0.4rem 0.55rem;
-  border-bottom: 1px solid var(--line);
-  vertical-align: top;
-}
-th {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  background: var(--stat);
-}
-.note {
-  margin: 0 0 0.85rem;
-  color: var(--muted);
-  font-size: 0.95rem;
-  font-style: italic;
-}
-.back-top {
-  text-align: right;
-  margin: 0.4rem 0 1.2rem;
-  font: 600 0.88rem/1.3 system-ui, -apple-system, sans-serif;
-}
-.follow-cta a { display:inline-block; padding:10px 18px; border-radius:999px; background:#f3eee6; color:#111 !important; font-weight:650; text-decoration:none; margin-bottom:10px; }
-.tip-jar a { font-weight:650; }
-.site-footer {
-  border-top: 1px solid var(--line);
-  padding: 1.15rem 0 0.4rem;
-  color: var(--muted);
-  font: 0.92rem/1.45 system-ui, -apple-system, sans-serif;
-}
-.site-footer p { margin: 0; }
-.home-link { color: #f3eee6; text-decoration: none; }
-.home-link:hover { text-decoration: underline; color: #fff; }
-@media (max-width: 640px) {
-  body { font-size: 17px; }
-  .site-header h1 { font-size: 1.7rem; }
-  section.block { padding: 1rem 0.9rem 0.25rem; }
-}
-
-section.block > h2 + .story { border-top: 0; }
-
-  
-/* What they said — pull-quote styles for wakeupsec.com briefs
- * Added Nov 17, 2026. Inject into the copied <style> block on the NEXT brief
- * publish. Do not commit or push a CSS-only change to already-published pages.
- * Matches the existing cream/navy/serif brief look, but larger than the
- * regular "What the writers are saying" blockquotes.
- */
-figure.pull-quote {
-  margin: 0.15rem 0 1.5rem;
-  padding: 0.2rem 0.15rem 0.4rem 1.15rem;
-  border-left: 3px solid var(--navy);
-  background: transparent;
-}
-figure.pull-quote blockquote {
-  margin: 0;
-  padding: 0;
-  border-left: 0;
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-  font-size: 1.42rem;
-  line-height: 1.38;
-  font-weight: 500;
-  color: var(--ink);
-  quotes: none;
-}
-figure.pull-quote blockquote p {
-  margin: 0;
-}
-figure.pull-quote blockquote p:first-child::before {
-  content: "“";
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-  font-size: 1.35em;
-  line-height: 0;
-  color: var(--navy);
-  margin-right: 0.05em;
-  font-weight: 600;
-}
-figure.pull-quote figcaption {
-  display: block;
-  margin: 0.7rem 0 0;
-  font: 500 0.88rem/1.4 system-ui, -apple-system, sans-serif;
-  color: var(--muted);
-}
-figure.pull-quote figcaption cite {
-  display: inline;
-  font-style: normal;
-  font-weight: 650;
-  color: var(--ink);
-}
-figure.pull-quote figcaption .src {
-  display: inline;
-}
-@media (max-width: 640px) {
-  figure.pull-quote blockquote {
-    font-size: 1.22rem;
-  }
-}
-
-/* Brief elements — added Nov 18, 2026 for the rebuilt Wed. Nov. 18 brief.
- * Inject into the copied <style> block at publish time (after pull-quote.css).
- * Uses the site's existing variables (--ink, --muted, --paper, --card, --line,
- * --accent, --navy, --stat). Do not push a CSS-only change to old pages.
- */
-.el { margin: 0 0 2.1rem; }
-.el .kicker { font: 700 0.72rem/1.2 system-ui, -apple-system, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.3rem; }
-.el h2.el-head { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.55rem; line-height: 1.2; margin: 0 0 0.75rem; padding-bottom: 0.45rem; border-bottom: 3px solid var(--ink); }
-.el h3.el-sub { font: 700 1.02rem/1.3 system-ui, -apple-system, sans-serif; margin: 1.3rem 0 0.4rem; color: var(--navy); }
-.el p { margin: 0 0 0.9rem; }
-/* Feature (Athletic-style long read) */
-.el-feature .nut { font-size: 1.12rem; line-height: 1.55; border-left: 3px solid var(--accent); padding-left: 0.9rem; }
-.my-take { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: 6px; padding: 0.85rem 1rem 0.2rem; margin: 1rem 0; }
-.my-take .label { font: 800 0.72rem/1 system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy); display: block; margin-bottom: 0.5rem; }
-.ripple { font-size: 0.95rem; background: var(--stat); padding: 0.55rem 0.8rem; border-radius: 6px; }
-/* Scoreboard strip */
-.scoreboard { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.6rem; }
-.scoreboard li { background: var(--navy); color: #fff; border-radius: 8px; padding: 0.65rem 0.8rem; }
-.scoreboard .score { font: 700 0.98rem/1.3 system-ui, sans-serif; display: block; font-variant-numeric: tabular-nums; }
-.scoreboard .sb-note { font-size: 0.82rem; line-height: 1.35; opacity: 0.85; display: block; margin-top: 0.25rem; }
-.scoreboard .sb-note a { color: #fff; text-decoration-color: rgba(255,255,255,0.6); }
-.scoreboard li.pending { background: transparent; color: var(--muted); border: 1px dashed var(--line); }
-/* Rank strip */
-.rank-strip { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; padding: 0; list-style: none; }
-.rank-strip li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 0.25rem 0.7rem; font: 600 0.88rem/1.3 system-ui, sans-serif; }
-.rank-strip li b { color: var(--accent); margin-right: 0.25rem; }
-.rank-strip li.out { opacity: 0.6; font-style: italic; }
-/* By the numbers */
-.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
-.numbers li { background: var(--stat); border-top: 4px solid var(--accent); border-radius: 6px; padding: 0.8rem 0.9rem; font-size: 0.92rem; line-height: 1.4; }
-.numbers .big { display: block; font: 800 1.75rem/1.1 "Iowan Old Style", Palatino, Georgia, serif; color: var(--ink); margin-bottom: 0.3rem; font-variant-numeric: tabular-nums; }
-/* Coach-speak rapid fire */
-.coach-speak { list-style: none; margin: 0; padding: 0; }
-.coach-speak li { display: grid; grid-template-columns: 2rem 1fr; gap: 0.4rem; padding: 0.6rem 0; border-bottom: 1px dotted var(--line); }
-.coach-speak .emoji { font-size: 1.35rem; line-height: 1.2; }
-/* Quick hits */
-.quick-hits { margin: 0; padding-left: 1.1rem; }
-.quick-hits li { margin: 0 0 0.45rem; font-size: 0.95rem; }
-/* Saturday's board */
-.board { width: 100%; border-collapse: collapse; font: 0.9rem/1.35 system-ui, sans-serif; }
-.board td { padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-.board td.game { font-weight: 700; }
-.board td.line { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--navy); font-weight: 600; }
-/* Watch guide */
-.watch-entry { margin: 0 0 1.2rem; }
-.watch-entry .w1 { font: 800 1rem/1.3 system-ui, sans-serif; margin: 0; }
-.watch-entry .w2 { font: 700 0.9rem/1.3 system-ui, sans-serif; color: var(--accent); margin: 0.1rem 0 0.35rem; }
-/* small pull quote inside other elements (uses figure.pull-quote) */
-.el figure.pull-quote.compact blockquote { font-size: 1.2rem; }
-@media (max-width: 640px) {
-  .el h2.el-head { font-size: 1.32rem; }
-  .board td.line { white-space: normal; }
-}
-
-.scoreboard .score { display: block; }
-.scoreboard .sb-row { display: flex; align-items: center; gap: 6px; padding: 2px 0; }
-.scoreboard .sb-row .tm { flex: 1; min-width: 0; }
-.scoreboard .sb-row .rk { font-size: 0.72rem; font-weight: 600; opacity: 0.75; margin-right: 1px; }
-.scoreboard .sb-row .pts { font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
-.scoreboard .sb-row.lose { font-weight: 500; opacity: 0.72; }
-.scoreboard .logo { width: 22px; height: 22px; object-fit: contain; flex: none;
-  background: #fff; border-radius: 50%; padding: 2px; box-sizing: content-box; }
-.scoreboard .logo-blank { width: 26px; flex: none; }
-
-/* closing mark (added Nov 20, 2026): quotes need both opening and closing double quotes */
-figure.pull-quote blockquote p:last-child::after {
-  content: "”";
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-  color: var(--navy);
-  margin-left: 0.03em;
-  font-weight: 600;
-}
-.scoreboard .sb-final { display: block; text-align: right; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; opacity: 0.75; text-transform: uppercase; }
-/* Scoreboard tile with Stat/Takeaway under it (Nov 22, 2026, t355u) */
-.scoreboard.detailed { grid-template-columns: 1fr; gap: 1.3rem; }
-.scoreboard li.has-detail { background: transparent; color: var(--ink); padding: 0; border-radius: 0; }
-.scoreboard .sb-tile { background: var(--navy); color: #fff; border-radius: 8px; padding: 0.65rem 0.8rem; max-width: 420px; }
-.scoreboard .sb-detail p { margin: 0.55rem 0 0; font-size: 0.95rem; line-height: 1.45; }
-.el ul.scoreboard { margin-bottom: 0.9rem; }
-.fact-box{border:1px solid #d7dce5;border-left:4px solid #0b2545;background:#f6f8fb;padding:.8rem 1rem;margin:1rem 0;border-radius:6px}.fact-box .fb-title{font-weight:700;margin:0 0 .4rem}.fact-box ul{margin:0;padding-left:1.1rem}.fact-box li{margin:.25rem 0}
-.watch-entry.also-today ul{margin:.3rem 0 0;padding-left:1.1rem}
-/* Nov 25, 2026 (t448u): Until Saturday-style take headlines (bold question line above each My take box) */
-.el-feature-short > p:has(> strong:only-child) { font: 700 1.25rem/1.3 Georgia, "Times New Roman", serif; margin: 1.6rem 0 0.4rem; }
-.my-take ul.brief { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
-.my-take ul.brief li { margin: 0.3rem 0; }
-
-/* Nov 29, 2026: report-card graphic, win-totals table, Stock Report, 5 Things */
-.brief-graphic { margin: 0.85rem 0 1.2rem; }
-.brief-graphic img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: var(--card); }
-.brief-graphic figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
-.brief-table-wrap { overflow-x: auto; margin: 0.7rem 0 1.2rem; }
-table.brief-table { width: 100%; border-collapse: collapse; font: 0.92rem/1.4 system-ui, -apple-system, sans-serif; font-variant-numeric: tabular-nums; }
-table.brief-table th, table.brief-table td { padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--line); text-align: left; }
-table.brief-table th { font: 700 0.75rem/1.2 system-ui, sans-serif; letter-spacing: 0.05em; text-transform: uppercase; color: var(--navy); background: var(--stat); }
-table.brief-table td:first-child, table.brief-table th:first-child { text-align: right; width: 3.2rem; }
-.stock-box { border-radius: 8px; padding: 0.75rem 0.95rem 0.35rem; margin: 0.7rem 0 1.1rem; border: 1px solid var(--line); }
-.stock-box.stock-up { background: #eef8f0; border-left: 4px solid #1a7f37; }
-.stock-box.stock-down { background: #fceeee; border-left: 4px solid #b42318; }
-.stock-box .stock-label { font: 800 1rem/1.2 system-ui, sans-serif; margin: 0 0 0.45rem; color: var(--ink); }
-.stock-box ul { margin: 0 0 0.45rem; padding-left: 1.15rem; }
-.stock-box li { margin: 0 0 0.55rem; }
-h3.things-head { font: 800 1.12rem/1.25 system-ui, -apple-system, sans-serif; margin: 1.45rem 0 0.65rem; padding: 0.5rem 0.75rem; border-radius: 6px; }
-h3.things-head.liked { color: #0f5132; background: #e8f6ec; border-left: 4px solid #1a7f37; }
-h3.things-head.disliked { color: #842029; background: #fce8e8; border-left: 4px solid #b42318; }
-ol.things-list { list-style: none; margin: 0; padding: 0; }
-ol.things-list li { display: grid; grid-template-columns: 3.1rem 1fr; gap: 0.55rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.85rem; margin: 0 0 0.55rem; }
-ol.things-list.liked li { border-left: 4px solid #1a7f37; }
-ol.things-list.disliked li { border-left: 4px solid #b42318; }
-.things-mark { font: 800 0.95rem/1.2 system-ui, sans-serif; color: var(--navy); }
-ul.things-bonus { margin: 0.15rem 0 1rem; padding: 0; list-style: none; }
-ul.things-bonus li { background: var(--stat); border: 1px dashed var(--line); border-radius: 8px; padding: 0.65rem 0.85rem; margin: 0 0 0.45rem; }
-@media (max-width: 640px) {
-  ol.things-list li { grid-template-columns: 2.6rem 1fr; padding: 0.6rem 0.7rem; }
-  h3.things-head { font-size: 1.02rem; }
-}
-
-/* Dec 1, 2026 (t675u): Wake Up SEC breakfast dividers, school-color header bars, Two-a-Days labels. */
-.el p.wu-div { text-align: center; color: var(--accent); letter-spacing: 0.08em; margin: 1.5rem 0 1.15rem; font-size: 0.95rem; line-height: 1; }
-.el h3.el-sub.school-bar { border-left: 6px solid var(--school, var(--accent)); padding-left: 0.75rem; margin-top: 1.5rem; }
-.el h3.school-alabama { --school: #9E1B32; }
-.el h3.school-arkansas { --school: #9D2235; }
-.el h3.school-auburn { --school: #0C2340; }
-.el h3.school-florida { --school: #0021A5; }
-.el h3.school-georgia { --school: #BA0C2F; }
-.el h3.school-kentucky { --school: #0033A0; }
-.el h3.school-lsu { --school: #461D7C; }
-.el h3.school-olemiss { --school: #CE1126; }
-.el h3.school-mississippistate { --school: #660000; }
-.el h3.school-missouri { --school: #F1B82D; }
-.el h3.school-oklahoma { --school: #841617; }
-.el h3.school-southcarolina { --school: #73000A; }
-.el h3.school-tennessee { --school: #FF8200; }
-.el h3.school-texas { --school: #BF5700; }
-.el h3.school-texasam { --school: #500000; }
-.el h3.school-vanderbilt { --school: #CFAE70; }
-.el h3.school-tcu { --school: #4D1979; }
-.el p.tad-label { font: 800 0.78rem/1.2 system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy); margin: 1.15rem 0 0.35rem; }
-.el ul.tad-bullets { list-style: none; padding-left: 0; margin: 0.35rem 0 0.8rem; }
-.el ul.tad-bullets li { position: relative; padding-left: 1.15rem; margin: 0.4rem 0; }
-.el ul.tad-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-
-/* Dec 3, 2026 (t743u): indented sub-bullets under numbered takeaways; 🏀 divider */
-.el ul.tad-bullets.tad-indent { margin: 0.3rem 0 0.9rem 1.75rem; }
-.el ul.tad-bullets.tad-indent li { font-size: 0.97em; }
-.el p.wu-div.wu-ball { font-size: 0.9rem; margin: 1.1rem 0 1rem; opacity: 0.85; }
-
-/* Dec 6, 2026 (t822u): numbered lists render as lists, with card layout when items have a bold headline */
-ol.ranked-list { list-style: none; margin: 0 0 1rem; padding: 0; }
-ol.ranked-list li { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.55rem; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.85rem; margin: 0 0 0.55rem; }
-ol.ranked-list .ranked-num { font: 800 1.15rem/1.2 system-ui, sans-serif; color: var(--navy); }
-ol.ranked-list .ranked-head { font: 700 1.02rem/1.3 system-ui, sans-serif; margin: 0 0 0.28rem; }
-ol.ranked-list .ranked-body { margin: 0; font-size: 0.98rem; line-height: 1.45; }
-ol.brief { margin: 0 0 1rem; padding-left: 1.4rem; }
-ol.brief li { margin: 0 0 0.55rem; }
-@media (max-width: 640px) {
-  ol.ranked-list li { grid-template-columns: 1.8rem 1fr; padding: 0.6rem 0.7rem; }
-}
-
-/* Dec 12, 2026 (pt915u): two-column comparison cards for scheme breakdowns */
-.vs-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0.8rem 0 0.6rem; }
-.vs-col { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 8px; padding: 0.7rem 0.85rem 0.3rem; }
-.vs-col.vs-b { border-top-color: var(--accent); }
-.vs-col .vs-name { font: 800 0.82rem/1.25 system-ui, -apple-system, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin: 0 0 0.5rem; }
-.vs-col.vs-b .vs-name { color: var(--accent-ink); }
-.vs-col ul { list-style: none; margin: 0; padding: 0; }
-.vs-col li { padding: 0.45rem 0; border-top: 1px dotted var(--line); font-size: 0.92rem; line-height: 1.4; }
-.vs-col .vs-label { display: block; font: 700 0.7rem/1.2 system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.15rem; }
-.vs-note { font-size: 0.85rem; color: var(--muted); margin: 0 0 1.1rem; }
-@media (max-width: 640px) {
-  .vs-compare { grid-template-columns: 1fr; gap: 0.6rem; }
-}
-
-/* Dec 19, 2026 (pt1092u): top CFP First Round schedule table only. The shared .brief-table first column
-   is a narrow right-aligned rank column; widen and left-align the game column here. */
-table.brief-table.cfp-sched { table-layout: fixed; }
-table.brief-table.cfp-sched td:first-child, table.brief-table.cfp-sched th:first-child { text-align: left; width: 58%; min-width: 11rem; }
-table.brief-table.cfp-sched td:nth-child(2), table.brief-table.cfp-sched th:nth-child(2) { width: 20%; white-space: nowrap; }
-table.brief-table.cfp-sched td:nth-child(3), table.brief-table.cfp-sched th:nth-child(3) { width: 22%; }
-ul.brief li > ul.brief.sub { margin: 0.35rem 0 0; }
-
-/* Own-text pull quotes (added Dec 19, 2026): a pull quote that is Wake Up SEC's own text, with no
-   speaker, gets class "own": no quotation marks and no attribution line. Attributed quotes keep both. */
-figure.pull-quote.own blockquote p:first-child::before,
-figure.pull-quote.own blockquote p:last-child::after {
-  content: none;
-}
-</style>
+  <title>Tuesday, Dec. 29, 2026 · Wake Up SEC Daily Brief</title>
+  <meta name="description" content="🏈 A longer portal: The NCAA extended the football transfer portal window by 26 days to Feb. 8 to comply with the Protect College Sports Act. 🔥 On the...">
+  <link rel="stylesheet" href="assets/redesign/redesign.css">
 </head>
 <body id="top">
-  <a class="skip" href="#main">Skip to brief</a>
-  <header class="site-header">
-    <div class="wrap">
-      <p class="brand">Wake Up SEC</p>
-      <h1>Daily Brief</h1>
-      <p class="date">Monday, Dec 28, 2026</p>
-      <nav class="archive" aria-label="Archive">
-        <h2>Archive</h2>
-        <ul>
-          <li><a href="briefs/2026-12-28.html">Monday, Dec 28, 2026</a></li>
-          <li><a href="briefs/2026-12-27.html">Sunday, Dec 27, 2026</a></li>
-          <li><a href="briefs/2026-12-26.html">Saturday, Dec 26, 2026</a></li>
-          <li><a href="briefs/2026-12-25.html">Friday, Dec 25, 2026</a></li>
-          <li><a href="briefs/2026-12-24.html">Thursday, Dec 24, 2026</a></li>
-          <li><a href="archive.html">All briefs</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-  <div class="wrap">
-
-<nav class="toc" aria-label="On this page">
-  <p>On this page</p>
-  <ol>
-    <li><a href="#stoops-lands-in-columbia">🐯 COACHING MOVE: Stoops lands in Columbia</a></li>
-    <li><a href="#who-shows-up-for-the-bowl">🦅 BOWL OPT-OUTS: Who shows up for the bowl</a></li>
-    <li><a href="#florida-bowl-availability">🐊 RELIAQUEST BOWL: Florida bowl availability</a></li>
-    <li><a href="#carter-declares-again">🍊 DRAFT WATCH: Carter declares again</a></li>
-    <li><a href="#why-austin-thomas-stayed">🦈 OLE MISS: Why Austin Thomas stayed</a></li>
-    <li><a href="#what-they-said">🎙️ WHAT THEY SAID</a></li>
-    <li><a href="#the-sec-s-best-quotes-of-2026">🗣️ YEAR IN REVIEW: The SEC's best quotes of 2026</a></li>
-    <li><a href="#sunday-s-women-s-routs">🏀 HOOPS ROUNDUP: Sunday's women's routs</a></li>
-    <li><a href="#richardson-s-rough-day">🏈 SEC PROS: Richardson's rough day</a></li>
-    <li><a href="#quick-hits">⚡ QUICK HITS</a></li>
-    <li><a href="#a-full-monday-of-hoops">📺 WATCH GUIDE: A full Monday of hoops</a></li>
-    <li><a href="#sunday">📊 SCOREBOARD: Sunday</a></li>
-    <li><a href="#the-sec-is-2-1-so-far">🏈 BOWL SCORECARD: The SEC is 2-1 so far</a></li>
-    <li><a href="#a-signing-date-in-sight">⚖️ PCSA: A signing date in sight</a></li>
-    <li><a href="#see-you-tomorrow">See you tomorrow</a></li>
-  </ol>
-</nav>
+<a class="skip" href="#main">Skip to brief</a>
+<header class="mast">
+<div class="wrap">
+<div class="mast-top">
+<p class="brand"><a href="index.html">The Daily Brief</a></p>
+<nav class="mast-nav" aria-label="Site"><a href="archive.html">Archive</a><a href="briefs/2026-12-28.html">Yesterday</a></nav>
+</div>
+<svg class="horizon" viewBox="0 0 720 54" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><defs><clipPath id="halfsky"><rect x="0" y="0" width="720" height="42"/></clipPath></defs><g stroke="#C9A35B" stroke-width="1.6" stroke-linecap="round" opacity="0.9"><path d="M360 4v6M334 12l4 4M386 12l-4 4M318 30h6M396 30h6"/></g><circle cx="360" cy="42" r="17" fill="#E4A34E" clip-path="url(#halfsky)"/><path d="M40 42H680" stroke="#C9A35B" stroke-width="1.4"/><path d="M300 42H420" stroke="#E4A34E" stroke-width="2.4"/></svg>
+<h1>Wake Up <span>SEC</span></h1>
+<p class="greet">Good morning, SEC country.</p>
+<p class="tagline">All 16 teams. Every sunrise.</p>
+<p class="mast-meta"><span>Tuesday, Dec. 29, 2026</span><span>15 min read</span></p>
+<p class="date" hidden>Tuesday, Dec 29, 2026</p>
+</div>
+</header>
+<div class="wrap">
 
 <main id="main">
-<p class="note"><strong>On the menu:</strong> 🐯 Stoops heads to Mizzou · 🦅 Auburn's no-opt-out bowl · 🐊 Florida's bowl absences · 🦈 Why Austin Thomas stayed · 🗣️ The SEC's best quotes of 2026 · 🏈 Bowl scorecard · 🏀 Monday hoops</p>
-<section class="el el-lead" id="lead">
-<ul class="brief"><li>🐯 <strong>Stoops to Columbia:</strong> Former Kentucky coach Mark Stoops <a href="#stoops-lands-in-columbia"><strong>is Missouri's new defensive coordinator</strong></a> after a year as a Texas analyst.</li><li>🦅 <strong>All in on the bowl:</strong> Auburn says it <a href="#who-shows-up-for-the-bowl"><strong>has no opt-outs for the Gator Bowl</strong></a> and Kentucky hasn't had any players announce plans to sit.</li><li>🐊 <strong>Baugh sits:</strong> Florida RB Jadan Baugh <a href="#florida-bowl-availability"><strong>isn't expected to play in the ReliaQuest Bowl</strong></a> as he prepares for the NFL Draft.</li></ul>
+<section class="el first-sip" id="first-sip" aria-labelledby="first-sip-title"><p class="sec-label"><span class="sec-name">The First Sip</span> <span class="sec-sub">Your morning in 60 seconds</span></p><h2 class="sr-only" id="first-sip-title" style="position:absolute;left:-9999px">The First Sip</h2><ul class="sip-list"><li><span>🏈 <strong>A longer portal:</strong> The NCAA <a href="#the-portal-runs-to-feb-8"><strong>extended the football transfer portal window by 26 days to Feb. 8</strong></a> to comply with the Protect College Sports Act.</span></li><li><span>🔥 <strong>On the Griddle:</strong> Our <a href="#way-too-early-2027-sec-hot-seat"><strong>way-too-early 2027 SEC hot seat</strong></a> opens with <strong>Shane Beamer</strong> at No. 1 hours before South Carolina kicks off in Birmingham.</span></li><li><span>🦈 <strong>Oxford's new OC:</strong> Ole Miss <a href="#leftwich-takes-over-knight-wants-the-job"><strong>hired Texas Tech's Mack Leftwich</strong></a> with full offensive control as <strong>Deuce Knight</strong> prepares to fight for the starting job.</span></li><li><span>🐯 <strong>LSU's trenches:</strong> <strong>Matt Moscona</strong> says LSU's staff <a href="#one-ol-starter-a-qb-waiting-and-more-exi"><strong>sees only one SEC-caliber offensive line starter right now</strong></a> while <strong>Sam Leavitt</strong>'s portal decision looms.</span></li></ul><details class="jump"><summary>Jump to a section</summary><nav aria-label="Sections"><ol><li><a href="#the-portal-runs-to-feb-8"><span>🏈 The Wake-Up Call<small>The portal runs to Feb. 8</small></span></a></li><li><a href="#way-too-early-2027-sec-hot-seat"><span>🔥 On the Griddle<small>Under pressure</small></span></a></li><li><a href="#south-carolina-vs-east-carolina"><span>🐔 South Carolina vs. East Carolina</span></a></li><li><a href="#leftwich-takes-over-knight-wants-the-job"><span>🦈 Leftwich takes over, Knight wants the job</span></a></li><li><a href="#one-ol-starter-a-qb-waiting-and-more-exi"><span>🐯 One OL starter, a QB waiting and more exits</span></a></li><li><a href="#what-they-said"><span>🗣️ Coffee Talk<small>What they said</small></span></a></li><li><a href="#roster-and-staff-moves"><span>🔄 Coming &amp; Going<small>Roster and staff moves</small></span></a></li><li><a href="#quick-hits-from-around-the-league"><span>🥐 Biscuit Bites<small>Quick hits</small></span></a></li><li><a href="#bowl-kickoff-and-10-men-s-hoops-games"><span>📺 On Today's Menu<small>Watch guide</small></span></a></li><li><a href="#monday-hoops"><span>📊 Last Night's Leftovers<small>Scores and hoops</small></span></a></li><li><a href="#the-sec-is-2-1-with-10-to-play"><span>🏈 The Daily Grind<small>By the numbers</small></span></a></li><li><a href="#one-for-the-road"><span>One for the Road</span></a></li></ol></nav></details></section>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-feature lead-story" id="the-portal-runs-to-feb-8">
+<p class="sec-label"><span class="sec-name">The Wake-Up Call</span> <span class="sec-sub">The biggest story in the SEC</span></p><p class="kicker">🏈 PORTAL WINDOW</p><h2 class="el-head">The portal runs to Feb. 8</h2>
+
+<p class="nut">The NCAA Division I Board of Directors <a href="https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/" target="_blank" rel="noopener noreferrer"><strong>extended the 2027 football transfer portal window by 26 days</strong></a> on Monday. Instead of closing Jan. 13 after a 10-day sprint, the window will now run from Jan. 4 through Feb. 8.</p>
+<p class="subhead"><strong>Why it changed, simply put.</strong></p>
+<ul class="brief"><li><strong>The new law:</strong> The extension brings NCAA rules in line with the Protect College Sports Act, which gives football players two weeks after the season's final game to enter the portal. This year's Playoff title game is in late January, so the window stretches into February.</li><li><strong>This year only, for now:</strong> The NCAA said the change applies to the 2026-27 academic year only while Division I reviews the future football calendar.</li><li><strong>One catch:</strong> Players still have to be admitted to their new school before its spring add/drop deadline.</li><li><strong>Expect a big crowd:</strong> Last January, 4,092 FBS players entered the portal (down 19% from 5,067 the year before) and 80% landed at another NCAA school.</li><li><strong>This one counts:</strong> Per an NCAA memo, players who enter the portal this cycle will <a href="https://sports.yahoo.com/college-football/breaking-news/article/ncaa-extends-college-football-transfer-portal-to-feb-8-to-comply-with-protect-college-sports-act-180516176.html" target="_blank" rel="noopener noreferrer"><strong>"be considered to have used their one transfer"</strong></a> under the new law's one-time transfer rule. That includes <a href="https://www.footballscoop.com/2026/12/28/ncaa-extends-transfer-portal-window-three-weeks-protect-college-sports-act" target="_blank" rel="noopener noreferrer"><strong>players leaving programs with head coaching changes</strong></a>, so a second move later would cost a year of eligibility.</li></ul>
+<div class="coffee-card"><p class="cc-head"><span class="cc-name">☕ Morning Coffee</span><span class="cc-sub">My take</span></p><p><strong>Don't expect the extra weeks to change much.</strong> A player has to be enrolled in classes at his new school to be eligible, and most (if not all) SEC programs require students to finalize spring enrollment well before Feb. 8.</p>
+<p>So for SEC targets, <strong>the practical deadline still comes long before the portal officially closes.</strong></p></div>
+</section>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-feature" id="way-too-early-2027-sec-hot-seat">
+<p class="sec-label"><span class="sec-name">On the Griddle</span> <span class="sec-sub">Who&#x27;s under the most pressure</span></p><p class="kicker">🔥 2027 HOT SEAT</p><h2 class="el-head">Way-too-early 2027 SEC hot seat</h2>
+
+<p class="nut">SEC schools fired no head coaches in 2026. <strong>That calm won't last forever</strong>, and a few seats are already warm heading into the portal window.</p>
+<figure class="brief-graphic"><img src="https://wakeupsec.com/img/briefs/2026-12-29-hot-seat-2027.png" alt="Way-too-early 2027 SEC football hot seat list" loading="lazy"></figure>
+<p><strong>1. 🐔 Shane Beamer, South Carolina (6-6\* · 39-36 overall, 20-29 SEC)</strong> <strong>AD Jeremiah Donati</strong> confirmed Nov. 30 that Beamer returns in 2027 with <a href="https://www.postandcourier.com/sports/carolina/gamecocks-shane-beamer-jeremiah-donati-2027/article_6b4135ef-d369-425e-a5c6-061367fa1077.html" target="_blank" rel="noopener noreferrer"><strong>"an expectation of accountability, improvement and results"</strong></a> and a standard of being in the Playoff conversation every year. <strong>Quarterback LaNorris Sellers</strong> is back and <strong>OC Kendal Briles</strong> signed a new deal, but <strong>Beamer's buyout drops to roughly $17 million</strong> after next season and the 2027 slate includes road trips to Georgia, Ole Miss, Auburn and Kentucky.</p>
+<p><strong>2. 🐶 Jeff Lebby, Mississippi State (5-7 · 12-25 overall, 3-22 SEC)</strong> CBS Sports framed 2027 as <a href="https://www.cbssports.com/college-football/news/mississippi-state-football-2027-roster-spending-kamario-taylor/" target="_blank" rel="noopener noreferrer"><strong>a "prove-it-or-lose-it" fourth season</strong></a> for Lebby, whose roughly $7.65 million buyout is the <strong>lowest among pressured SEC coaches</strong>. On <a href="https://traffic.omny.fm/d/clips/e04eefd4-7e66-4d07-9ab3-a93601155fb1/ba84e113-2875-45dd-9c38-a95b01091eac/67c203fe-352a-406b-a1f6-b52e012c0cb7/audio.mp3?utm_source=Podcast&amp;in_playlist=74d7b9b1-00ac-4c62-9bb2-a95b01091eb1" target="_blank" rel="noopener noreferrer"><em>The Chuck Oliver Show</em></a>, <strong>Gene's Page reporter David Murray</strong> noted State leads the SEC with high-20s portal exits and saved its NIL budget to pour into the offensive line.</p>
+<figure class="pull-quote compact"><blockquote><p>Jeff Lebby's career as a head coach hangs on his offensive line recruiting in the portal this period.</p></blockquote><figcaption>— David Murray, <a href="https://traffic.omny.fm/d/clips/e04eefd4-7e66-4d07-9ab3-a93601155fb1/ba84e113-2875-45dd-9c38-a95b01091eac/67c203fe-352a-406b-a1f6-b52e012c0cb7/audio.mp3?utm_source=Podcast&amp;in_playlist=74d7b9b1-00ac-4c62-9bb2-a95b01091eb1" target="_blank" rel="noopener noreferrer"><em>The Chuck Oliver Show</em></a>, Mon. Dec. 28</figcaption></figure>
+<p><strong>3. 👍 Mike Elko, Texas A&amp;M (4-8 · 23-15 overall)</strong> <strong>A tumble from 11-2 and the Playoff to 4-8</strong> (1-8 SEC) changed the mood in College Station fast. Board backing and a massive buyout protect him for now, but <a href="https://12thman.com/news/2026/12/23/tamu-names-david-benedict-new-director-of-athletics" target="_blank" rel="noopener noreferrer"><strong>new AD David Benedict arrived Dec. 23</strong></a>, <strong>OC Mike Norvell</strong> is tasked with fixing the offense and an industry insider told USA TODAY Elko <a href="https://www.usatoday.com/story/sports/ncaaf/2026/12/17/college-football-hot-seat-2027-lincoln-riley-deion-sanders-shane-beamer-dabo-swinney/93268817007/" target="_blank" rel="noopener noreferrer"><strong>"better watch out if he doesn't win at least eight games next year."</strong></a></p>
+<p><strong>4. 🐗 Ryan Silverfield, Arkansas (4-8 · Year 1)</strong> First-year coaches rarely sit this high, but Silverfield fired both coordinators (hiring <strong>OC Jake Spavital</strong> and <strong>DC Cory Sanders</strong>), lost starting <strong>QB KJ Jackson</strong> to the portal and now reports to <a href="https://www.si.com/college/arkansas/football/ryan-silverfield-starts-year-two-with-a-new-boss-a-new-staff-and-no-quarterback" target="_blank" rel="noopener noreferrer"><strong>new athletics CEO Donnie King</strong></a>, who said Arkansas should expect to contend for national championships.</p>
+<p><strong>5. ⚓ Clark Lea, Vanderbilt (4-8 · 30-44 overall)</strong> Falling from 10-3 to 4-8 stung in Nashville. <strong>DC Steve Gregory</strong> left for NC State, <a href="https://www.si.com/college/vanderbilt/football/clark-lea-set-to-lead-offseason-with-staff-changes-and-new-transfer-portal-philosophy" target="_blank" rel="noopener noreferrer"><strong>more staff changes are expected</strong></a> and leading rusher <strong>Sedrick Alexander</strong> headlines double-digit portal exits. A <a href="https://www.cbssports.com/college-football/news/clark-lea-vanderbilt-contract-extension/" target="_blank" rel="noopener noreferrer"><strong>six-year extension</strong></a> and returning SEC Freshman of the Year <strong>QB Jared Curtis</strong> give Lea real cushion.</p>
+<p><strong>6. 🐯 Lane Kiffin, LSU (7-5\* · Year 1)</strong> A seven-year, $91 million contract with a <a href="https://heavy.com/sports/college-football/lsu-tigers/lsu-lane-kiffin-buyout-details-contract-reveal-cost-dismiss-coach/" target="_blank" rel="noopener noreferrer"><strong>buyout topping $62 million</strong></a> makes an early exit unrealistic. Still, a 7-5 debut and losing <strong>DC Blake Baker</strong> to Ohio State and <strong>OC Charlie Weis Jr.</strong> to Alabama were <strong>not the splash LSU wanted</strong>.</p>
+<p><strong>7. 🐘 Kalen DeBoer, Alabama (10-3 · 30-11 overall)</strong> <strong>AD Greg Byrne</strong> <a href="https://www.tuscaloosanews.com/story/sports/college/football/2026/12/03/greg-byrne-alabama-football-kalen-deboer-2027/92980478007/" target="_blank" rel="noopener noreferrer"><strong>backed DeBoer publicly</strong></a> and DeBoer <a href="https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/07/kalen-deboer-staying-alabama-football-shuts-down-michigan-rumors/93136577007/" target="_blank" rel="noopener noreferrer"><strong>shut down the Michigan rumors</strong></a>, but missing the Playoff after a home Iron Bowl loss left a mark. As USA TODAY's Blake Toppmeyer put it, those 10 days <a href="https://www.usatoday.com/story/sports/ncaaf/2026/12/07/kalen-deboer-stays-alabama-buyout-michigan-football-candidates/93130206007/" target="_blank" rel="noopener noreferrer"><strong>"ignited a hot seat under DeBoer where it previously didn't exist."</strong></a></p>
+<p><strong>Safe for now:</strong> <strong>Kirby Smart</strong> (Georgia), <strong>Steve Sarkisian</strong> (Texas), <strong>Josh Heupel</strong> (Tennessee), <strong>Brent Venables</strong> (Oklahoma), <strong>Eli Drinkwitz</strong> (Missouri), <strong>Pete Golding</strong> (Ole Miss, who just hired <strong>OC Mack Leftwich</strong>), <strong>Alex Golesh</strong> (Auburn), <strong>Jon Sumrall</strong> (Florida) and <strong>Will Stein</strong> (Kentucky).</p>
+<p class="note"><em>\*Pre-bowl record. South Carolina plays East Carolina today and LSU plays Iowa State on Saturday.</em></p>
 <p class="wu-div">☕ ━━━━━━━━ ☕</p>
 </section>
-<section class="el el-feature" id="stoops-lands-in-columbia">
-<p class="kicker">🐯 COACHING MOVE</p><h2 class="el-head">Stoops lands in Columbia</h2>
-<p class="nut"><strong>Mark Stoops</strong> is <a href="https://www.cbssports.com/college-football/news/missouri-mark-stoops-defensive-coordinator-kentucky-texas/" target="_blank" rel="noopener noreferrer"><strong>staying in the SEC as Missouri's defensive coordinator</strong></a> per ESPN via CBS Sports.</p>
-<p><strong>The facts.</strong></p>
-<ul class="brief"><li>📋 <strong>The job:</strong> He replaces <strong>Corey Batoon</strong> who is <a href="https://www.saturdaydownsouth.com/news/college-football/stanford-set-to-hire-mizzou-dc-corey-batoon-to-same-position-per-report/" target="_blank" rel="noopener noreferrer"><strong>leaving to run Stanford's defense</strong></a>. Batoon is expected to <a href="https://www.kansascity.com/sports/college/sec/university-of-missouri/article318750526.html" target="_blank" rel="noopener noreferrer"><strong>call Missouri's defense in Thursday's Texas Bowl</strong></a> against Baylor first.</li><li>🤘 <strong>The gap year:</strong> Stoops spent 2026 as a defensive analyst at Texas where Will Muschamp's defense <a href="https://www.cbssports.com/college-football/news/missouri-mark-stoops-defensive-coordinator-kentucky-texas/" target="_blank" rel="noopener noreferrer"><strong>ranked inside the top 20 nationally in scoring, total yards and run defense</strong></a>.</li><li>🐱 <strong>The Kentucky years:</strong> He was fired in December 2025 after 13 seasons and left as <a href="https://www.cbssports.com/college-football/news/missouri-mark-stoops-defensive-coordinator-kentucky-texas/" target="_blank" rel="noopener noreferrer"><strong>the program's all-time wins leader</strong></a> at 82-80 (38-68 SEC). He led Kentucky to two 10-win seasons.</li><li>🧱 <strong>The staff:</strong> He joins recent defensive additions <strong>DL coach Tracy Rocker</strong> and <strong>EDGE coach Kevin Peoples</strong>.</li></ul>
-<p><strong>☕ My take</strong></p>
-<p><strong>Is Mark Stoops a smart hire for Missouri?</strong></p>
-<p>Yes. It's a great move.</p>
-<ul class="brief"><li>Stoops is a prideful, hard-nosed coach and I'd guess some time away has him motivated.</li><li>His system at Kentucky got stale and wasn't the best fit for the NIL era. Running a defense is a different job.</li><li><strong>Will Muschamp</strong> was one of the best coordinator hires in the country last offseason. This could be Missouri's version of that hire.</li></ul>
-<p>If I were a Missouri fan I'd be excited about Stoops as a defensive coordinator.</p>
-<p>As a head coach? Not so much. But that's not the job.</p>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-feature" id="south-carolina-vs-east-carolina">
+<p class="kicker">🐔 BIRMINGHAM BOWL</p><h2 class="el-head">South Carolina vs. East Carolina</h2>
+
+<ul class="brief"><li><strong>When &amp; where:</strong> Tuesday, Dec. 29 · 2 p.m. ET · Protective Stadium (Birmingham, Ala.) · ESPN</li><li><strong>Line:</strong> <a href="https://www.espn.com/college-football/game/_/gameId/401874424" target="_blank" rel="noopener noreferrer"><strong>South Carolina -14 · Total 47.5</strong></a></li><li><strong>Watchability:</strong> 🥓🥓 (2 of 5 bacon strips)</li><li><strong>What's at stake:</strong> Shane Beamer can't lose to a Group of 6 Carolina team as roughly a two-touchdown favorite, with LaNorris Sellers expected to play, to finish with a losing record. Just win, baby, and then get back to retention and the portal.</li><li><strong>Who's in, who's out:</strong> <strong>LaNorris Sellers</strong> is expected to play, while <a href="https://www.cbssports.com/betting/news/south-carolina-east-carolina-odds-prediction-time-2026-birmingham-bowl-picks/" target="_blank" rel="noopener noreferrer"><strong>WR Nyck Harbor (injury), DE Dylan Stewart (opt-out) and CB Vicari Swain (opt-out)</strong></a> are out for South Carolina (6-6). <strong>Mitch Griffis</strong> is expected to start at quarterback for East Carolina (7-5) after <strong>Emory Williams</strong> entered the portal.</li><li><strong>Lock:</strong> <strong>South Carolina -13.5</strong></li></ul>
+<p class="wu-div">☕ ━━━━━━━━ ☕</p>
 </section>
-<section class="el el-feature" id="who-shows-up-for-the-bowl">
-<p class="kicker">🦅 BOWL OPT-OUTS</p><h2 class="el-head">Who shows up for the bowl</h2>
-<p class="nut">A day after Shane Beamer criticized two South Carolina starters for skipping the Birmingham Bowl two more SEC teams sent a different message.</p>
-<ul class="brief"><li>🦅 <strong>Auburn:</strong> Auburn247 says <a href="https://x.com/Auburn247/status/2137329164432847200" target="_blank" rel="noopener noreferrer"><strong>Auburn has no opt-outs</strong></a> for Wednesday's Gator Bowl against Louisville.</li><li>🗣️ <strong>Chas Nimrod:</strong> Asked why he's playing instead of opting out to prepare for the NFL Draft the Auburn receiver said <a href="https://x.com/Auburn247/status/2137292664273797154" target="_blank" rel="noopener noreferrer"><strong>"Just because of everything Auburn has given to me."</strong></a></li><li>🐱 <strong>Kentucky:</strong> The Wildcats held their first Music City Bowl practice Sunday in Nashville and so far <a href="https://x.com/KySportsRadio/status/2137330815549718708" target="_blank" rel="noopener noreferrer"><strong>no Kentucky players have announced plans to opt out</strong></a> per WKYT's Nick Howard.</li><li>🐊 <strong>Florida:</strong> The exception is Jadan Baugh who isn't expected to play Thursday (more below).</li></ul>
-<p><strong>☕ My take</strong></p>
-<p><strong>Do bowls still matter to players?</strong></p>
-<p>To some players on some teams. But not nearly enough across the board for bowls to keep their prestige and relevance.</p>
-<figure class="pull-quote compact own"><blockquote><p>Opt-outs are one of many reasons I expect most non-Playoff bowl games to go away after this season.</p></blockquote></figure>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-feature" id="leftwich-takes-over-knight-wants-the-job">
+<p class="kicker">🦈 OXFORD SHAKEUP</p><h2 class="el-head">Leftwich takes over, Knight wants the job</h2>
+
+<p class="nut">Ole Miss landed Texas Tech offensive coordinator <strong>Mack Leftwich</strong> on Monday after he helped guide the Red Raiders to <strong>consecutive Playoff berths</strong>.</p>
+<ul class="brief"><li><strong>Full control:</strong> On <a href="https://audio4.redcircle.com/episodes/cdefae93-3615-410f-bacd-d1651e853c0c/stream.mp3" target="_blank" rel="noopener noreferrer"><em>Talk of Champions</em></a>, <strong>Ben Garrett</strong> and <strong>Brad Logan</strong> reported Leftwich will run whatever offense he wants with hiring power, ending the "too many cooks" setup from 2026: "He's the final say, as it should be."</li><li><strong>Golding's pitch:</strong> "He's a tremendous football coach whose numbers speak for themselves," <strong>Pete Golding</strong> <a href="https://www.saturdaydownsouth.com/news/college-football/pete-golding-comments-on-hiring-of-new-oc-mack-leftwich/" target="_blank" rel="noopener noreferrer"><strong>said of Leftwich</strong></a>.</li><li><strong>An overnight flip:</strong> Late Sunday, Leftwich had an Ole Miss offer but was <a href="https://www.lubbockonline.com/story/sports/college/red-raiders/2026/12/28/texas-tech-football-mack-leftwich-ole-miss-rebels/93393241007/" target="_blank" rel="noopener noreferrer"><strong>"expected to remain with the Red Raiders,"</strong></a> per On3 via the Lubbock Avalanche-Journal. By Monday morning, he had <a href="https://x.com/PeteThamel/status/2137561708344271037" target="_blank" rel="noopener noreferrer"><strong>told Tech officials he was leaving</strong></a>. On3's Tech site called it <a href="https://www.on3.com/sites/red-raider-sports/news/tumultuous-24-hours-leads-to-mack-leftwich-split-from-texas-tech/" target="_blank" rel="noopener noreferrer"><strong>"a tumultuous 24 hours"</strong></a>, and its <strong>Lane Selph</strong> flagged <a href="https://x.com/LaneSelph/status/2137668594200690905" target="_blank" rel="noopener noreferrer"><strong>"some strong words from a source directly involved"</strong></a> about how the exit was handled.</li><li><strong>Lubbock's parting shot:</strong> That may explain why <strong>Texas Tech Board of Regents chairman Cody Campbell</strong> responded on X with <a href="https://www.si.com/college/olemiss/football/texas-tech-cody-campbell-shares-snarky-reaction-to-ole-miss-mack-leftwich-hire" target="_blank" rel="noopener noreferrer"><strong>"a personal expression of gratitude to @OleMissFB"</strong></a> hours later.</li><li><strong>Deuce Knight's stance:</strong> <em>Talk of Champions</em> reported that "Deuce Knight's excited about being an Ole Miss Rebel next year and his full intention is being a starting quarterback." Still, the show said Ole Miss plans <a href="https://audio4.redcircle.com/episodes/cdefae93-3615-410f-bacd-d1651e853c0c/stream.mp3" target="_blank" rel="noopener noreferrer"><strong>to add a portal quarterback to come in and directly compete</strong></a> rather than handing him the job uncontested.</li></ul>
+<p class="subhead"><strong>What to expect from Leftwich's offense</strong></p>
+<ul class="brief"><li><strong>The production:</strong> Leftwich offenses ranked 60th, 41st, 42nd and 42nd in opponent-adjusted EPA per snap the last four years at Texas State and Texas Tech. <strong>Ole Miss was 10th in that stat in 2026</strong> before its bowl game. That's not exactly what Rebels fans want after the Lane Kiffin, Charlie Weis Jr., Trinidad Chambliss and Kewan Lacy years.</li><li><strong>Big-game duds:</strong> <strong>0 points, 215 yards and four turnovers against Oregon</strong> in the 2025 Playoff. Three empty fourth-quarter possessions while blowing a 33-21 lead to Utah in the Big 12 title game. Three first-half points and 20 in regulation against a not-so-impressive Miami defense in the 2026 Playoff, going 3-for-15 on third down.</li><li><strong>Finishing drives:</strong> The offense <strong>hasn't been great at it</strong> in recent years.</li><li><strong>The fit:</strong> This is the biggest positive. <strong>Leftwich matches the Rebels' recent offensive identity</strong>. An Air Raid guy who came up under <strong>Eric Morris</strong>, he uses the width of the field with elements of veer-and-shoot and vertical choice routes. Texas Tech sits second this season with 88 offensive plays of 20-plus yards.</li><li><strong>The QB question:</strong> <strong>Who starts for Ole Miss in 2027</strong>, and is he a decisive thrower who can hit vertical routes?</li><li><strong>The QB résumé:</strong> Leftwich identified, recruited and developed eventual No. 1 pick <strong>Cam Ward</strong> at Incarnate Word. He oversaw <strong>Lindsey Scott Jr.</strong> throwing an FCS-record 60 touchdown passes and winning the FCS equivalent of the Heisman. He made <strong>TJ Finley</strong> look like a good G6 quarterback and got the most out of <strong>Thomas Castellanos</strong> this season.</li><li><strong>The key:</strong> <strong>The running game</strong>, as it usually is in the SEC. If defenses can stop the run without regular safety help, they can commit two safeties to guard against the vertical shots Leftwich offenses love.</li></ul>
 </section>
-<section class="el el-feature" id="florida-bowl-availability">
-<p class="kicker">🐊 RELIAQUEST BOWL</p><h2 class="el-head">Florida bowl availability</h2>
-<p class="nut">Florida (8-4) opens bowl practice in Tampa with most of its roster intact.</p>
-<ul class="brief"><li>🏃 <strong>Jadan Baugh:</strong> The star running back <a href="https://247sports.com/college/florida/article/florida-gators-football-injury-update-reliaquest-bowl-roster-largely-intact-294887117/" target="_blank" rel="noopener noreferrer"><strong>hasn't practiced since the regular season ended</strong></a> and isn't expected to play as he prepares to declare for the 2027 NFL Draft. He's a widely projected first-round pick and watched Sunday's practice.</li><li>✅ <strong>Only one draft opt-out:</strong> Swamp247 says Baugh is the only Gator expected to opt out while looking ahead to the draft. <strong>DE Emmanuel Oyebadejo</strong> who accepted a Senior Bowl invite and <strong>LB Myles Graham</strong> who is considering going pro both practiced Sunday.</li><li>🩹 <strong>Four out after surgery:</strong> Jon Sumrall said four players won't play after postseason surgery: 1. <strong>WR VBIII</strong> 2. <strong>WR Bailey Stockton</strong> who caught 43 passes for 432 yards 3. <strong>LB Jaden Robinson</strong> 4. <strong>TE Evan Chieca</strong> who didn't practice Sunday and isn't expected to be available</li></ul>
-<figure class="pull-quote compact"><blockquote><p>Those are the guys that were surgical that we went ahead and had it done now to give them the best opportunity to return to play in [spring training camp].</p></blockquote><figcaption>— Jon Sumrall, <a href="https://247sports.com/college/florida/article/florida-gators-football-injury-update-reliaquest-bowl-roster-largely-intact-294887117/" target="_blank" rel="noopener noreferrer">Swamp247</a>, Sun. Dec. 27</figcaption></figure>
-<p>Florida (No. 19) plays Nebraska (7-5) <a href="https://247sports.com/college/florida/article/florida-gators-football-injury-update-reliaquest-bowl-roster-largely-intact-294887117/" target="_blank" rel="noopener noreferrer"><strong>Thursday at noon on ESPN</strong></a> and is a 2.5-point favorite per DraftKings.</p>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-feature" id="one-ol-starter-a-qb-waiting-and-more-exi">
+<p class="kicker">🐯 BATON ROUGE RESET</p><h2 class="el-head">One OL starter, a QB waiting and more exits</h2>
+
+<p class="nut">LSU still has Saturday's Liberty Bowl against Iowa State, but <strong>the offseason rebuild is already the main story in Baton Rouge.</strong></p>
+<ul class="brief"><li><strong>One offensive lineman:</strong> On <a href="https://dts.podtrac.com/redirect.mp3/pdrl.fm/9f5bf2/lockedon.simplecastaudio.com/8d8427ff-cd2c-4e24-8df6-c26ecde34ce7/episodes/bb2304fa-7a29-4fd4-9be0-4f0969dc6f23/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=8d8427ff-cd2c-4e24-8df6-c26ecde34ce7&amp;awEpisodeId=bb2304fa-7a29-4fd4-9be0-4f0969dc6f23&amp;feed=4q9SasrY" target="_blank" rel="noopener noreferrer"><em>Locked On LSU</em></a>, <strong>Matt Moscona</strong> reported the staff felt top-to-bottom OL development lagged in 2026 and believes "they have one SEC caliber starter right now, like today. And that's Weston Davis." With backup <strong>C Ryan Miret</strong> (53 snaps, 82.5 PFF grade per Moscona) headed to the portal, LSU will likely chase a proven portal center alongside in-house option <strong>William Satterwhite</strong>.</li><li><strong>Sam Leavitt watch:</strong> <strong>Leavitt is practicing and expected to play in the Liberty Bowl</strong>, but On3's Pete Nakos said he remains <a href="https://atozsports.com/college-football/lsu-tigers-news/new-report-speculation-football-lsu-head-coach-lane-kiffin-tigers-offseason/" target="_blank" rel="noopener noreferrer"><strong>"fairly confident" Leavitt enters the portal</strong></a> after the game.</li><li><strong>Pass-rush loss:</strong> <strong>EDGE Princewill Umanmielen</strong> <a href="https://www.saturdaydownsouth.com/news/college-football/lsu-star-princewill-umanmielen-officially-declares-for-2027-nfl-draft/" target="_blank" rel="noopener noreferrer"><strong>declared for the 2027 NFL Draft</strong></a> after posting 9.5 sacks and 14 tackles for loss in his one season with the Tigers.</li><li><strong>Following Baker:</strong> LSU safeties analyst <strong>Noah Joseph</strong> is <a href="https://www.saturdaydownsouth.com/news/college-football/another-lsu-defensive-assistant-will-follow-blake-baker-to-ohio-state-per-report/" target="_blank" rel="noopener noreferrer"><strong>expected to join Blake Baker at Ohio State</strong></a>, per Lettermen Row's Mick Walker, after safeties coach Jake Olsen made the same move.</li><li><strong>Front office and backfield:</strong> <strong>Assistant GM JR Belton</strong> is <a href="https://www.louisianasports.net/2026/12/28/lsu-assistant-gm-jr-belton-leaving-for-miami/lsu-sports/" target="_blank" rel="noopener noreferrer"><strong>leaving for the same role at Miami</strong></a> after five years on LSU's staff. Running backs <strong>Raycine Guillory Jr.</strong> and <strong>Harlem Berry</strong> <a href="https://lsutigerswire.usatoday.com/story/sports/college/lsu/football/2026/12/28/lsu-football-transfer-portal-raycine-guillory-harlem-berry-running-back/93400781007/" target="_blank" rel="noopener noreferrer"><strong>both plan to enter the portal</strong></a> with Dilin Jones returning as the lead back.</li></ul>
 </section>
-<section class="el el-feature" id="carter-declares-again">
-<p class="kicker">🍊 DRAFT WATCH</p><h2 class="el-head">Carter declares again</h2>
-<p class="nut">Tennessee LB <strong>Arion Carter</strong> <a href="https://www.tennessean.com/story/sports/college/university-of-tennessee/football/2026/12/27/arion-carter-declares-nfl-draft-2027-tennessee-football-linebacker/93337060007/" target="_blank" rel="noopener noreferrer"><strong>declared for the 2027 NFL Draft</strong></a> per CBS Sports' Matt Zenitz.</p>
-<ul class="brief"><li>🔁 <strong>Take two:</strong> He briefly entered the 2026 draft then returned to Tennessee.</li><li>📊 <strong>The season:</strong> The All-SEC linebacker led Tennessee with 85 tackles in 11 games with 11.5 tackles for loss and five sacks.</li><li>📉 <strong>The projection:</strong> He's viewed as a Day 3 pick.</li></ul>
-<p><strong>🐘 Alabama:</strong> Captain and safety <strong>Bray Hubbard</strong> <a href="https://www.si.com/college/alabama/football/bray-hubbard-shares-final-words-declares-2027-nfl-draft" target="_blank" rel="noopener noreferrer"><strong>declared too</strong></a> and thanked Nick Saban for giving "a quarterback from Mississippi an opportunity to play defensive back." He also wrote to his late mother: "although you aren't physically here to share this moment with me, I carry you with me every single day."</p>
-<p><strong>☕ My take</strong></p>
-<p><strong>Was coming back the right call for Arion Carter?</strong></p>
-<p>Remember that Carter probably would've stayed in the draft if not for an injury. Cancer research and Vols fans benefited greatly.</p>
-<ul class="brief"><li>He got a silly suspension over the tiniest of impermissible benefits: a $427 flight from his agent.</li><li>He turned it into a pledge that <a href="https://www.tennessean.com/story/sports/college/university-of-tennessee/football/2026/12/27/arion-carter-declares-nfl-draft-2027-tennessee-football-linebacker/93337060007/" target="_blank" rel="noopener noreferrer"><strong>raised $39,795 for cancer research</strong></a>.</li><li>He stabilized one of the best defensive fronts in college football and somehow dodged the injury bug that demolished the rest of the team.</li></ul>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-quotes" id="what-they-said">
+<p class="sec-label"><span class="sec-name">Coffee Talk</span> <span class="sec-sub">What they said</span></p><p class="kicker">🗣️ COFFEE TALK</p><h2 class="el-head">What they said</h2>
+
+<div class="quote-grid"><figure class="pull-quote featured compact"><blockquote><p>I don't think there's a reason to panic. ... They better be pretty active in the portal. And I have every reason to believe Alabama will be.</p></blockquote><figcaption>— <a href="https://www.si.com/fannation/college/cfb-hq/news/paul-finebaum-downplays-concerns-sec-powerhouse-roster-changes" target="_blank" rel="noopener noreferrer"><strong>Paul Finebaum</strong></a> on Alabama's defensive departures, noting the 24-team Playoff in 2027 gives more margin for error</figcaption></figure><figure class="pull-quote compact"><blockquote><p>I'm really hungry. ... It's last, last shot.</p></blockquote><figcaption>— Georgia <strong>QB Gunner Stockton</strong> ahead of Friday's Peach Bowl Playoff quarterfinal, replayed on <a href="https://traffic.megaphone.fm/CMGA5626498599.mp3" target="_blank" rel="noopener noreferrer"><em>DawgNation Daily</em></a></figcaption></figure><figure class="pull-quote compact"><blockquote><p>I was talking to SEC commissioner Sankey, and he was telling me before the game [that] Tennessee is the loudest stadium in the country — the loudest place he's ever been.</p></blockquote><figcaption>— <a href="https://atozsports.com/nashville/volunteers/espn-sec-commissioner-greg-sankey-vols-neyland-stadium-tennessee-playoff-iowa/" target="_blank" rel="noopener noreferrer">ESPN's <strong>Joey Galloway</strong></a>, recalling Greg Sankey's remark before Iowa-Tennessee</figcaption></figure></div>
 </section>
-<section class="el el-feature" id="why-austin-thomas-stayed">
-<p class="kicker">🦈 OLE MISS</p><h2 class="el-head">Why Austin Thomas stayed</h2>
-<p class="nut"><strong>Ole Miss GM Austin Thomas</strong> <a href="https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job" target="_blank" rel="noopener noreferrer"><strong>changed his mind</strong></a> and won't be North Carolina's GM. Five days earlier ESPN's Pete Thamel reported he was finalizing a multi-year deal with UNC.</p>
-<p><strong>What we know</strong></p>
-<ul class="brief"><li>💼 <strong>The promotion:</strong> CBS Sports' Matt Zenitz and Neal McCready reported he <a href="https://bleacherreport.com/articles/25549494-after-talks-bill-belichicks-unc-ole-miss-gm-austin-thomas-reportedly-makes-decision-future" target="_blank" rel="noopener noreferrer"><strong>keeps his GM duties and gets promoted to a senior athletic department role</strong></a>.</li><li>🏷️ <strong>The match:</strong> The News &amp; Observer notes that senior role <a href="https://www.newsobserver.com/sports/college/acc/unc/article318749534.html" target="_blank" rel="noopener noreferrer"><strong>matches what his job at UNC would have been</strong></a>.</li><li>🤐 <strong>No reason given:</strong> <a href="https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/austin-thomas-backs-out-of-unc-job-stays-at-ole-miss" target="_blank" rel="noopener noreferrer"><strong>No reason was given</strong></a> for the reversal per PFT.</li></ul>
-<p><strong>What UNC looks like right now</strong></p>
-<ul class="brief"><li>🏈 Bill Belichick <a href="https://www.newsobserver.com/sports/college/acc/unc/article318749534.html" target="_blank" rel="noopener noreferrer"><strong>passed on a chance to publicly commit to UNC</strong></a> amid NFL rumors.</li><li>📉 The Tar Heels lost five of their last seven and finished 6-7.</li><li>🧩 UNC still has no offensive coordinator, no defensive coordinator and no GM.</li></ul>
-<p><strong>Analysis.</strong> Put those together and the choice makes sense. Thomas gets the senior title UNC offered without leaving Oxford.</p>
-<p>And signing on with a coach who might leave for the NFL is a risk he doesn't have to take. That's my read and not a reported reason.</p>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-quick-hits" id="roster-and-staff-moves">
+<p class="sec-label"><span class="sec-name">Coming &amp; Going</span> <span class="sec-sub">Roster and staff moves</span></p><p class="kicker">🔄 COMING &amp; GOING</p><h2 class="el-head">Roster and staff moves</h2>
+
+<ul class="moves"><li><span class="pill pill-staff">Departure</span><div class="move-body">🐊 <strong>Florida:</strong> <strong>QB coach Joe Craddock</strong> is <a href="https://www.saturdaydownsouth.com/news/college-football/florida-qb-coach-joe-craddock-hired-to-acc-offensive-coordinator-position-per-report/" target="_blank" rel="noopener noreferrer"><strong>leaving to become Wake Forest's offensive coordinator</strong></a>, per On3's Pete Nakos.</div></li><li><span class="pill pill-out">Portal</span><div class="move-body"><strong>USC EDGE Luke Wafle:</strong> Rivals' No. 1 overall 2026 recruit <a href="https://www.on3.com/news/usc-edge-luke-wafle-plans-to-enter-ncaa-transfer-portal/" target="_blank" rel="noopener noreferrer"><strong>plans to enter the transfer portal</strong></a> after recording 46 tackles, 12.5 tackles for loss and six sacks as a freshman. He did not travel to the Las Vegas Bowl against Ole Miss.</div></li><li><span class="pill pill-out">Portal</span><div class="move-body"><strong>Wafle's market:</strong> Because he signed a multi-year deal, USC holds the final say on entering his name; On3's Pete Nakos says he could command well over $3 million on the open market, making him an immediate name to watch for SEC pass-rush buyers.</div></li><li><span class="pill pill-return">Returning</span><div class="move-body">👍 <strong>Texas A&amp;M:</strong> <strong>Team captain LB Daymion Sanford</strong> (53 tackles, four TFLs, one sack, one interception) <a href="https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/12/28/texas-aggies-football-daymion-sanford-return-2027/93401717007/" target="_blank" rel="noopener noreferrer"><strong>announced his return for 2027</strong></a>, joining S Dalton Brooks as the second returning captain.</div></li><li><span class="pill pill-return">Returning</span><div class="move-body">🍊 <strong>Tennessee:</strong> Starting <strong>LB Jeremiah Telander</strong> (57 tackles, eight TFLs, three sacks, one pick-six) <a href="https://www.saturdaydownsouth.com/news/college-football/jeremiah-telander-re-signs-with-tennessee-will-return-in-2027/" target="_blank" rel="noopener noreferrer"><strong>re-signed for 2027</strong></a>, giving DC Jim Knowles a 52-game veteran in the middle.</div></li><li><span class="pill pill-return">Returning</span><div class="move-body">🐗 <strong>Arkansas:</strong> Starting <strong>DT Hunter Osborne</strong> (12 starts in 2026) <a href="https://www.wholehogsports.com/news/2026/dec/28/arkansas-football-defensive-lineman-hunter-osborne-announces-return-for-2027-season/" target="_blank" rel="noopener noreferrer"><strong>announced he will return</strong></a> for his final season ("Let's run it back").</div></li><li><span class="pill pill-return">Returning</span><div class="move-body">🐱 <strong>Kentucky:</strong> Starting <strong>LB Grant Godfrey</strong> (team-high 103 tackles, three sacks, one interception, third-team All-SEC) <a href="https://heavy.com/sports/college-football/kentucky-grant-godfrey-linebacker-return-2027/" target="_blank" rel="noopener noreferrer"><strong>re-signed for 2027</strong></a>, his agent told On3's Hayes Fawcett. Starting <strong>RT Malachi Wood</strong> (10 starts) <a href="https://www.on3.com/teams/kentucky-wildcats/news/malachi-wood-announces-return-for-2027-season/" target="_blank" rel="noopener noreferrer"><strong>is back too</strong></a>, joining LG Olaus Alinen as returning starters up front.</div></li><li><span class="pill pill-return">Returning</span><div class="move-body">🐘 <strong>Alabama:</strong> Safety <strong>Ivan Taylor</strong> (two interceptions and two fumble recoveries as a key reserve) <a href="https://rolltidewire.usatoday.com/story/sports/college/crimson-tide/football/2026/12/28/alabama-football-ivan-taylor-decision-2027/93401554007/" target="_blank" rel="noopener noreferrer"><strong>re-signed for 2027</strong></a> and has a leg up to start with Keon Sabb and Bray Hubbard gone. <strong>TE Kaleb Edwards</strong> (26 catches, 330 yards, four TDs) <a href="https://www.saturdaydownsouth.com/news/college-football/alabama-te-kaleb-edwards-re-signs-with-crimson-tide-will-return-in-2027/" target="_blank" rel="noopener noreferrer"><strong>re-signed too</strong></a>, as did freshman <strong>WR Cederian Morgan</strong> (three TDs on seven catches), <a href="https://www.saturdaydownsouth.com/news/college-football/alabama-wr-cederian-morgan-re-signs-with-crimson-tide/" target="_blank" rel="noopener noreferrer"><strong>giving Keelon Russell two more targets back</strong></a>.</div></li><li><span class="pill pill-draft">NFL Draft</span><div class="move-body">🐊 <strong>Florida:</strong> <strong>LB Myles Graham</strong> is practicing in Tampa while weighing the NFL Draft against a senior year: <a href="https://www.wcjb.com/2026/12/28/florida-practices-nebraska-reliaquest-bowl-myles-graham-weighs-future/" target="_blank" rel="noopener noreferrer"><strong>"It goes back and forth. I mean, I haven't decided anything."</strong></a></div></li><li><span class="pill pill-out">Portal</span><div class="move-body">⚓ <strong>Vanderbilt:</strong> <strong>CB Jordan Matthews</strong> (six starts in 2026) <a href="https://www.si.com/college/vanderbilt/football/another-vanderbilt-football-defensive-back-enters-transfer-portal" target="_blank" rel="noopener noreferrer"><strong>plans to enter the portal</strong></a>, the 12th Commodore to do so this month.</div></li><li><span class="pill pill-out">Portal</span><div class="move-body">🤘 <strong>Texas:</strong> Sophomore <strong>DT Josiah Sharma</strong> <a href="https://www.burntorangenation.com/texas-longhorns-football/109590/josiah-sharma-ncaa-transfer-portal-texas-longhorns" target="_blank" rel="noopener noreferrer"><strong>plans to enter the transfer portal</strong></a> with three seasons of eligibility remaining.</div></li><li><span class="pill pill-out">Portal</span><div class="move-body">🤘 <strong>Texas:</strong> Freshman <strong>RB Jett Walker</strong>, who didn't appear in a game, <a href="https://longhornswire.usatoday.com/story/sports/college/longhorns/football/2026/12/28/texas-football-transfer-portal-jett-walker-enter/93397032007/" target="_blank" rel="noopener noreferrer"><strong>is set to enter the portal</strong></a>.</div></li></ul>
 </section>
-<section class="el el-pull-quotes" id="what-they-said">
-<h2 class="el-head">🎙️ WHAT THEY SAID</h2>
-<figure class="pull-quote"><blockquote><p>We just won by like 50, and everybody's miserable. … I've been waiting for this.</p></blockquote><figcaption>— Larry Knight, Georgia's first-year outside linebackers coach, as retold by DC Glenn Schumann, <a href="https://www.dawgnation.com/football/larry-knight-knew-georgia-was-him-we-just-won-by-like-50-everybodys-miserable/QG4KZKSXTRAMZPCTMDIW7SN7FQ/" target="_blank" rel="noopener noreferrer">DawgNation</a>, published Sat. Dec. 26</figcaption></figure>
-<figure class="pull-quote"><blockquote><p>I'm coming back next year.</p></blockquote><figcaption>— Darius Gray, South Carolina offensive lineman, <a href="https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-star-offensive-lineman-set-to-return-for-2027-season/" target="_blank" rel="noopener noreferrer">On3</a>, Sun. Dec. 27</figcaption></figure>
-<p><strong>🐔 South Carolina keeps its freshmen:</strong> Gray started 11 games and earned On3 Freshman All-America honors.</p>
-<p>On3 reports QB LaNorris Sellers' decision to return <a href="https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-star-offensive-lineman-set-to-return-for-2027-season/" target="_blank" rel="noopener noreferrer"><strong>played a large factor</strong></a> in his own decision. Freshman All-American <strong>DT Noah Clark</strong> said he <a href="https://www.saturdaydownsouth.com/news/college-football/noah-clark-reportedly-set-to-return-to-south-carolina-in-2027/" target="_blank" rel="noopener noreferrer"><strong>signed a new deal to return</strong></a> too.</p>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-quick-hits" id="quick-hits-from-around-the-league">
+<p class="sec-label"><span class="sec-name">Biscuit Bites</span> <span class="sec-sub">Quick hits from around the league</span></p><p class="kicker">🥐 BISCUIT BITES</p><h2 class="el-head">Quick hits from around the league</h2>
+
+<ul class="quick-hits"><li>🤘 <strong>Rose Bowl stays put:</strong> Despite a flood watch and forecasts of three to eight inches of rain in Pasadena, a Rose Bowl spokesperson told On3 there is <a href="https://www.on3.com/news/rose-bowl-officials-no-chance-wake-forest-texas-quarterfinal-gets-moved-despite-flood-watch/" target="_blank" rel="noopener noreferrer"><strong>"no chance" Friday's No. 5 Texas vs. No. 4 Wake Forest quarterfinal</strong></a> (8 p.m. ET, ESPN) gets moved.</li><li>🐶 <strong>GameDay to Atlanta:</strong> ESPN's College GameDay will spend New Year's Day at <a href="https://on3.com/news/espn-college-gameday-heading-peach-bowl-byu-vs-georgia-cfp-quarterfinal/" target="_blank" rel="noopener noreferrer"><strong>the Peach Bowl for No. 1 Georgia vs. No. 8 BYU</strong></a>.</li><li>🤘 <strong>Sark's pressure:</strong> <strong>Paul Finebaum</strong> said <strong>Steve Sarkisian</strong> faces <a href="https://on3.com/news/paul-finebaum-steve-sarkisian-under-most-pressure-in-college-football-playoff-quarterfinals/" target="_blank" rel="noopener noreferrer"><strong>the most pressure of any coach left in the Playoff</strong></a> and that a Rose Bowl loss to Wake Forest "would just be embarrassing."</li><li>🐊 <strong>Sumrall at WWE Raw:</strong> <strong>Florida coach Jon Sumrall</strong> attended WWE Monday Night Raw in Tampa with former Gators <strong>DE Titus O'Neil</strong> during ReliaQuest Bowl week, drawing an arena shout-out and <a href="https://x.com/onlygators/status/2137713004699398459" target="_blank" rel="noopener noreferrer"><strong>flashing a Gator chomp</strong></a>.</li><li><strong>Men's hoops:</strong> Former LSU wing <strong>RJ Luis Jr.</strong> <a href="https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/" target="_blank" rel="noopener noreferrer"><strong>signed with French top-division club Cholet Basket</strong></a>, ending his bid to return to college basketball after signing multiple NBA contracts.</li><li>🤘 <strong>Women's hoops:</strong> <strong>Annette Smith-Knight</strong>, the all-time leading scorer for Texas women's basketball and a member of its 1986 national title team, <a href="https://www.espn.com/womens-college-basketball/story/_/id/50906484/texas-basketball-legend-annette-smith-knight-dies-64" target="_blank" rel="noopener noreferrer"><strong>died Sunday at 64</strong></a>. She scored 2,523 points, the most in Texas men's or women's basketball history.</li></ul>
 </section>
-<section class="el el-feature" id="the-sec-s-best-quotes-of-2026">
-<p class="kicker">🗣️ YEAR IN REVIEW</p><h2 class="el-head">The SEC's best quotes of 2026</h2>
-<p class="nut"><strong>1. Will Stein, Kentucky.</strong> SEC Media Days, asked why he thinks he can win big at Kentucky. <a href="https://www.on3.com/teams/kentucky-wildcats/news/because-of-luckett-will-steins-because-of-me-is-a-top-quote-in-2026/" target="_blank" rel="noopener noreferrer"><strong>"I think because of me, to be honest. … I have seen it at the highest levels. I know what it takes to recruit at this level."</strong></a></p>
-<p><strong>2. Pete Golding, Ole Miss.</strong> SEC Media Days, recalling his pitch to Trinidad Chambliss and Kewan Lacy to stay instead of following Lane Kiffin to LSU. <a href="https://www.on3.com/news/new-ole-miss-coach-pete-golding-tried-to-be-polite-it-lasted-17-minutes/" target="_blank" rel="noopener noreferrer"><strong>"Google Lane Kiffin, the dude they'd have built a statue of here three days ago. Google his name right now. They wouldn't piss on him if he was on fire."</strong></a></p>
-<p><strong>3. Lane Kiffin, LSU.</strong> At halftime with LSU up 31-3 on Clemson. <a href="https://www.theclemsoninsider.com/2026/09/06/kiffin-imagine-if-we-had-pro-players/" target="_blank" rel="noopener noreferrer"><strong>"Imagine if we had pro players."</strong></a></p>
-<p><strong>4. Josh Heupel, Tennessee.</strong> SEC Media Days, on Kiffin's return to Neyland. <a href="https://www.newsweek.com/sports/ncaa/tennessees-josh-heupel-pokes-fun-at-lane-kiffin-at-sec-media-days-12220664" target="_blank" rel="noopener noreferrer"><strong>"Whether it's the grocery stores stocked up on mustard, or the sports stores that they've got reinforcements on the golf balls, hopefully Knoxville is ready for his arrival."</strong></a></p>
-<p><strong>5. Steve Sarkisian, Texas, and Jon Sumrall.</strong> Sarkisian took a shot at how Ole Miss accepts transfers' credits. Sarkisian: <a href="https://www.newsweek.com/sports/ncaa/texas-steve-sarkisian-slams-ole-miss-basket-weaving-11944016" target="_blank" rel="noopener noreferrer"><strong>"All you have to do is take basket weaving, and you can get an Ole Miss degree."</strong></a> Sumrall: "Grateful to coach at a top 10 public university that also offers advanced basket weaving."</p>
-<p><strong>6. Lane Kiffin, LSU.</strong> Reliving Texas' game-winning touchdown. <a href="https://www.on3.com/news/lane-kiffin-reveals-initial-thoughts-texas-game-winning-td-not-going-to-f-ing-cover-the-guy/" target="_blank" rel="noopener noreferrer"><strong>"It's going to come down to this and we're not going to f</strong>*ing cover the guy? He's going to walk in the f<strong>*ing end zone?"</strong></a></p>
-<p><strong>7. John Calipari, Arkansas.</strong> On his nonconference schedule. <a href="https://www.foxnews.com/outkick-sports/john-calipari-jokes-crack-putting-together-arkansas-wildly-difficult-schedule" target="_blank" rel="noopener noreferrer"><strong>"Our schedule is ridiculous. Why I opened the season with Virginia, I must have been on crack."</strong></a></p>
-<p><strong>8. Shane Beamer, South Carolina.</strong> SEC Media Days, on low expectations. <a href="https://www.postandcourier.com/dupe-asset/gamecocks-sec-media-days-shane-beamer/article_2409ba7e-3dcd-4350-a5d5-9f1f184312f7.html" target="_blank" rel="noopener noreferrer"><strong>"All those guys are back, and they're a year older, but everybody thinks we suck."</strong></a></p>
-<p><strong>9. Eli Drinkwitz, Missouri.</strong> On a replay ruling against Mizzou in the loss to Texas. <a href="https://www.usatoday.com/story/sports/ncaaf/sec/2026/11/07/arch-manning-fumble-missouri-texas-sec-officials-explained/92667611007/" target="_blank" rel="noopener noreferrer"><strong>"If I say what I want to say, I'm going to get fined until I don't have any retirement."</strong></a></p>
-<p><strong>10. Mike Elko, Texas A&amp;M.</strong> After the 27-6 loss to Missouri, on critics at TexAgs, which Billy Liucci co-owns. He <a href="https://www.cbssports.com/college-football/news/mike-elko-cesspool-texas-a-m-apology/" target="_blank" rel="noopener noreferrer"><strong>apologized two days later</strong></a>. <a href="https://www.espn.com/college-football/story/_/id/50857803/best-quotes-college-football-2026" target="_blank" rel="noopener noreferrer"><strong>"There's one group that I really don't care much about. Billy's cesspool can go be Billy's cesspool."</strong></a></p>
-<p><strong>Honorable mentions:</strong> Elko's <a href="https://www.on3.com/teams/tennessee-volunteers/news/tennessee-football-texas-am-mike-elko-transcript/" target="_blank" rel="noopener noreferrer"><strong>"Our offense is inept"</strong></a>, Sarkisian on Arch Manning ("Part of it makes me laugh, the other part of it pisses me off"), Calipari's "I'm gonna put the Lakers together" and Rueben Chinyelu's "What 'if'? We're winning it."</p>
-<p>## 🔄 ROSTER CHECK · Who's staying, going and hiring</p>
-<p><strong>Staff and front office</strong></p>
-<ul class="brief"><li>🦈 <strong>Ole Miss:</strong> On3's Pete Nakos reports Ole Miss <a href="https://x.com/RedRaiderSports/status/2137403948172501172" target="_blank" rel="noopener noreferrer"><strong>made an offer to Texas Tech OC Mack Leftwich</strong></a> and sees him as a priority target. The job opened Dec. 11 when John David Baker left for Baylor. Pete Golding <a href="https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/17/ole-miss-football-offensive-coordinator-search-pete-golding/93279258007/" target="_blank" rel="noopener noreferrer"><strong>had hoped to hire by Dec. 20</strong></a> so the new OC could work the Las Vegas Bowl.</li><li>🐯 <strong>LSU:</strong> Lane Kiffin is <a href="https://www.footballscoop.com/2026/12/27/sources-lsu-lane-kiffin-planning-promote-donnie-both-assistant-general-manager-football-strategy" target="_blank" rel="noopener noreferrer"><strong>planning to promote offensive analyst Donnie Both to assistant general manager</strong></a> overseeing football strategy per FootballScoop. Both followed Kiffin from Ole Miss and has been LSU's lead quarterbacks analyst.</li></ul>
-<p><strong>Coming back</strong></p>
-<ul class="brief"><li>🍊 <strong>Tennessee:</strong> All-American <strong>CB Ty Redmond</strong> <a href="https://www.on3.com/teams/tennessee-volunteers/news/ty-redmond-tennessee-football-roster-2027/" target="_blank" rel="noopener noreferrer"><strong>re-signed for 2027</strong></a> after ranking third nationally with 16 pass breakups.</li><li>🍊 <strong>Tennessee:</strong> The current belief is that star <strong>WR Mike Matthews</strong> <a href="https://x.com/mzenitz/status/2137366496057671912" target="_blank" rel="noopener noreferrer"><strong>will return to college instead of leaving for the NFL</strong></a> per CBS Sports' Matt Zenitz. He had 39 catches for 608 yards and four TDs in 10 games before a season-ending injury.</li><li>👍 <strong>Texas A&amp;M:</strong> <strong>OL Trovon Baugh</strong> <a href="https://x.com/TexAgs/status/2137356241429303490" target="_blank" rel="noopener noreferrer"><strong>will return for 2027</strong></a> per TexAgs.</li></ul>
-<p><strong>Heading out</strong></p>
-<ul class="brief"><li>👍 <strong>Texas A&amp;M:</strong> Starting <strong>LT Tyree Adams</strong> <a href="https://www.si.com/college/tamu/football/texas-am-loses-another-key-offensive-piece-to-the-transfer-portal" target="_blank" rel="noopener noreferrer"><strong>plans to enter the transfer portal</strong></a> after starting 12 games.</li><li>🐗 <strong>Arkansas:</strong> <strong>K Max Gilbert</strong> plans to enter the portal with one year left after making 17 of 26 field goals. He's <a href="https://www.on3.com/sites/hawg-beat/news/arkansas-kicker-plans-to-enter-transfer-portal/" target="_blank" rel="noopener noreferrer"><strong>the fifth Arkansas specialist headed for the portal</strong></a>.</li><li>🐯 <strong>LSU:</strong> True freshman <strong>OL Ryan Miret</strong> is <a href="https://x.com/Hayesfawcett3/status/2137356420362518826" target="_blank" rel="noopener noreferrer"><strong>entering the portal with four years of eligibility left</strong></a> per his agent via On3's Hayes Fawcett.</li></ul>
-</section>
-<section class="el el-feature" id="sunday-s-women-s-routs">
-<p class="kicker">🏀 HOOPS ROUNDUP</p><h2 class="el-head">Sunday's women's routs</h2>
-<ul class="brief"><li>🐯 <strong>Women's hoops: No. 6 LSU 125, Alcorn State 37.</strong> Eight Tigers scored in double figures and LSU <a href="https://www.secsports.com/news/2026/12/no-6-lsu-steals-the-show-in-rout-of-alcorn-state" target="_blank" rel="noopener noreferrer"><strong>tied its school record with 29 steals</strong></a>. The Tigers are 15-0 and open SEC play at Auburn on Thursday.</li><li>🦈 <strong>Women's hoops: No. 21 Ole Miss 94, Mississippi Valley State 51.</strong> Jaida Civil had 17 points, seven rebounds and five assists.</li><li>🍊 <strong>Men's hoops: Tennessee.</strong> Fifth-year <strong>F Christian Fermin</strong> <a href="https://www.on3.com/teams/tennessee-volunteers/news/christian-fermin-tennessee-basketball-roster-team/" target="_blank" rel="noopener noreferrer"><strong>is no longer with the program</strong></a> per Volquest. He had been away since missing the Marist game on Dec. 20.</li></ul>
-<p class="nut">No SEC men's teams played Sunday.</p>
-</section>
-<section class="el el-feature" id="richardson-s-rough-day">
-<p class="kicker">🏈 SEC PROS</p><h2 class="el-head">Richardson's rough day</h2>
-<ul class="brief"><li>🐊 <strong>Anthony Richardson:</strong> The former Florida quarterback threw four interceptions and lost a fumble in the Colts' 41-23 loss to the Bengals. He called it <a href="https://coltswire.usatoday.com/story/sports/nfl/colts/2026/12/27/anthony-richardson-weighs-in-5-turnover-performance-bengals/93387544007/" target="_blank" rel="noopener noreferrer"><strong>"terrible"</strong></a> and he's the only quarterback this season with five turnovers in a game. - He left briefly after a hit to his left elbow then returned and threw another interception. - Coach Shane Steichen said Richardson <a href="https://www.nfl.com/news/after-anthony-richardson-s-worst-game-of-season-his-nfl-future-rides-on-what-comes-next" target="_blank" rel="noopener noreferrer"><strong>will start next week against Cleveland</strong></a> because he wants him to "grow through these opportunities."</li><li>👍 <strong>Will Lee III:</strong> The former Texas A&amp;M cornerback <a href="https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/12/27/texas-aggies-football-will-lee-iii-first-nfl-interception-panthers-steelers/93390375007/" target="_blank" rel="noopener noreferrer"><strong>picked off Will Howard for his first NFL interception</strong></a> as the Panthers beat the Steelers 16-6.</li></ul>
-</section>
-<section class="el el-quick-hits" id="quick-hits">
-<h2 class="el-head">⚡ QUICK HITS</h2>
-<ul class="quick-hits"><li>💍 <strong>Engaged:</strong> Former LSU stars <strong>Paul Skenes</strong> and <strong>Livvy Dunne</strong> <a href="https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement" target="_blank" rel="noopener noreferrer"><strong>announced their engagement</strong></a> Sunday. Skenes proposed on a New York City rooftop on Dec. 21.</li></ul>
-</section>
-<section class="el el-watch-guide" id="a-full-monday-of-hoops">
-<p class="kicker">📺 WATCH GUIDE</p><h2 class="el-head">A full Monday of hoops</h2>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-watch-guide" id="bowl-kickoff-and-10-men-s-hoops-games">
+<p class="sec-label"><span class="sec-name">On Today's Menu</span> <span class="sec-sub">What to watch, when and where</span></p><p class="kicker">📺 ON TODAY&#x27;S MENU</p><h2 class="el-head">Bowl kickoff and 10 men's hoops games</h2>
+
 <p>All times Eastern.</p>
-<div class="watch-entry"><p class="w1">🏀 Women's hoops: Kent State (2-10) at No. 5 Kentucky (13-0)</p><p class="w2">Today, 3 p.m. ET on SEC Network+</p><p>Kentucky <a href="https://www.espn.com/womens-college-basketball/scoreboard/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>hosts a nonconference visitor</strong></a> while still unbeaten.</p></div>
-<div class="watch-entry"><p class="w1">🏀 Women's hoops: Gardner-Webb (1-12) at No. 1 South Carolina (15-0)</p><p class="w2">Today, 6 p.m. ET on SEC Network+</p><p>The top-ranked Gamecocks <a href="https://www.espn.com/womens-college-basketball/scoreboard/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>stay home</strong></a> before SEC play.</p></div>
-<div class="watch-entry"><p class="w1">🏀 Men's hoops: Jackson State (2-11) at No. 19 Ole Miss (12-1)</p><p class="w2">Today, 7 p.m. ET on SEC Network+</p><p>Ole Miss is a <a href="https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>34.5-point favorite</strong></a> per DraftKings.</p></div>
-<p><strong>Also today</strong></p>
-<p><strong>Women's</strong> (<a href="https://www.espn.com/womens-college-basketball/scoreboard/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>ESPN schedule and TV</strong></a>)</p>
-<ul class="brief"><li>Georgia Southern (5-9) at Georgia (11-3), 3 p.m. on SEC Network+.</li><li>Jackson State (2-8) at Mississippi State (12-1), 4 p.m. on SEC Network+.</li><li>South Alabama (4-10) at Auburn (10-4), 7 p.m. on SEC Network+.</li><li>Little Rock (4-9) at No. 13 Vanderbilt (12-2), 7:30 p.m. on SEC Network+.</li><li>UL Monroe (4-10) at Arkansas (11-1), 7:30 p.m. on SEC Network+.</li><li>Harvard (9-5) at No. 3 Texas (15-0), 8 p.m. on SEC Network+.</li></ul>
-<p><strong>Men's</strong> (<a href="https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261228/group/23" target="_blank" rel="noopener noreferrer"><strong>ESPN lines and TV</strong></a>)</p>
-<ul class="brief"><li>Gardner-Webb (4-10) at No. 25 Kentucky (10-3), 7 p.m. on SEC Network. Kentucky -30.5.</li><li>Campbell (6-7) at Mississippi State (9-4), 7:30 p.m. on SEC Network+. Mississippi State -18.5.</li><li>Washington State (6-9) at No. 4 LSU (12-0), 8 p.m. on SEC Network+. LSU -20.5.</li><li>UL Monroe (3-11) at Oklahoma (8-5), 8 p.m. on SEC Network+. Oklahoma -27.5.</li></ul>
+<div class="match-grid"><article class="match-card featured-game"><p class="mc-sport">🐔 Football</p><p class="mc-teams">East Carolina (7-5) vs. South Carolina (6-6) · Birmingham Bowl</p><p class="mc-when">Today, 2 p.m. ET on ESPN</p><p class="mc-note">South Carolina <a href="https://www.espn.com/college-football/game/_/gameId/401874424" target="_blank" rel="noopener noreferrer"><strong>kicks off the SEC's bowl week at Protective Stadium in Birmingham</strong></a>.</p></article>
+<article class="match-card featured-game"><p class="mc-sport">🏀 Men's hoops</p><p class="mc-teams">Long Island (2-12) at No. 8 Florida (11-2)</p><p class="mc-when">Today, 6 p.m. ET on SEC Network</p><p class="mc-note">Florida is <a href="https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261229/group/23" target="_blank" rel="noopener noreferrer"><strong>a 42.5-point favorite in Gainesville</strong></a>.</p></article>
+<article class="match-card featured-game"><p class="mc-sport">🏀 Men's hoops</p><p class="mc-teams">Samford (8-5) at Alabama (8-5)</p><p class="mc-when">Today, 10 p.m. ET on SEC Network</p><p class="mc-note">Alabama hosts an in-state test as <a href="https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261229/group/23" target="_blank" rel="noopener noreferrer"><strong>a 25.5-point favorite</strong></a>.</p></article></div>
+<p><a href="https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261229/group/23" target="_blank" rel="noopener noreferrer"><strong>Also today · Men's hoops</strong></a></p>
+<ul class="brief"><li>South Carolina State (4-10) at South Carolina (11-2), 6 p.m. on SEC Network+. South Carolina -25.5.</li><li>Norfolk State (5-12) at No. 24 Tennessee (10-3), 7 p.m. on SEC Network+. Tennessee -30.5.</li><li>North Florida (9-6) at Georgia (10-3), 7 p.m. on SEC Network+. Georgia -25.5.</li><li>East Texas A&amp;M (4-9) at No. 2 Texas (13-0), 8 p.m. on SEC Network+. Texas -36.5.</li><li>Alcorn State (0-13) at No. 8 Vanderbilt (13-0), 8 p.m. on SEC Network. Vanderbilt -49.5.</li><li>Prairie View A&amp;M (4-9) at No. 23 Texas A&amp;M (12-1), 8 p.m. on SEC Network+. Texas A&amp;M -36.5.</li><li>UT Rio Grande Valley (7-6) at Arkansas (9-4), 8 p.m. on SEC Network+. Arkansas -23.5.</li><li>Morgan State (4-10) at Auburn (9-4), 8:30 p.m. on SEC Network+. Auburn -39.5.</li></ul>
+<p>No SEC women's games are scheduled Tuesday.</p>
 </section>
-<section class="el el-scoreboard" id="sunday">
-<p class="kicker">📊 SCOREBOARD</p><h2 class="el-head">Sunday</h2>
-<ul class="scoreboard"><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/99.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 6</span> LSU</span><span class="pts">125</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Alcorn State</span><span class="pts">37</span></span></span><span class="sb-note">Women's hoops · ESPN</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/145.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 21</span> Ole Miss</span><span class="pts">94</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Mississippi Valley State</span><span class="pts">51</span></span></span><span class="sb-note">Women's hoops · ESPN</span></li></ul>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-scoreboard" id="monday-hoops">
+<p class="sec-label"><span class="sec-name">Last Night's Leftovers</span> <span class="sec-sub">Scores and hoops roundup</span></p><p class="kicker">📊 SCOREBOARD</p><h2 class="el-head">Monday hoops</h2>
+
+<ul class="scoreboard"><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/145.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 19</span> Ole Miss</span><span class="pts">94</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Jackson State</span><span class="pts">49</span></span></span><span class="sb-note">Men's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/96.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 25</span> Kentucky</span><span class="pts">73</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Gardner-Webb</span><span class="pts">60</span></span></span><span class="sb-note">Men's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/344.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Mississippi State</span><span class="pts">89</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Campbell</span><span class="pts">67</span></span></span><span class="sb-note">Men's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/99.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 4</span> LSU</span><span class="pts">86</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/265.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Washington State</span><span class="pts">63</span></span></span><span class="sb-note">Men's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/201.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Oklahoma</span><span class="pts">69</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png" alt="" width="22" height="22" loading="lazy"><span class="tm">UL Monroe</span><span class="pts">60</span></span></span><span class="sb-note">Men's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 1</span> South Carolina</span><span class="pts">107</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Gardner-Webb</span><span class="pts">38</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/96.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 5</span> Kentucky</span><span class="pts">81</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Kent State</span><span class="pts">42</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/238.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 13</span> Vanderbilt</span><span class="pts">98</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Little Rock</span><span class="pts">46</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/61.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Georgia</span><span class="pts">82</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/290.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Georgia Southern</span><span class="pts">44</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/344.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Mississippi State</span><span class="pts">85</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Jackson State</span><span class="pts">44</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Auburn</span><span class="pts">79</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/6.png" alt="" width="22" height="22" loading="lazy"><span class="tm">South Alabama</span><span class="pts">61</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/251.png" alt="" width="22" height="22" loading="lazy"><span class="tm"><span class="rk">No. 3</span> Texas</span><span class="pts">76</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/108.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Harvard</span><span class="pts">60</span></span></span><span class="sb-note">Women's hoops</span></li><li><span class="score"><span class="sb-row win"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/8.png" alt="" width="22" height="22" loading="lazy"><span class="tm">Arkansas</span><span class="pts">93</span></span><span class="sb-row lose"><img class="logo" src="https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png" alt="" width="22" height="22" loading="lazy"><span class="tm">UL Monroe</span><span class="pts">66</span></span></span><span class="sb-note">Women's hoops</span></li></ul>
+<h3 class="el-sub">Monday's highlights</h3>
+<p class="nut"><strong>Men's hoops:</strong></p>
+<ul class="brief"><li>🦈 <strong>No. 19 Ole Miss 94, Jackson State 49:</strong> <strong>Ilias Kamardine</strong> scored 18 points and <strong>Adam Clark</strong> dished nine assists as the Rebels improved to 13-1 in <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921041" target="_blank" rel="noopener noreferrer"><strong>an easy home win</strong></a>.</li><li>🐱 <strong>No. 25 Kentucky 73, Gardner-Webb 60:</strong> <strong>Kam Williams</strong> led with 21 points and <strong>Malachi Moreno</strong> grabbed 12 rebounds as Kentucky moved to 11-3 in <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911400" target="_blank" rel="noopener noreferrer"><strong>its final nonconference tune-up</strong></a>.</li><li>🐶 <strong>Mississippi State 89, Campbell 67:</strong> <strong>Josh Hubbard</strong> poured in 23 points and <strong>Tristan Reed</strong> pulled down 17 rebounds to <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401906799" target="_blank" rel="noopener noreferrer"><strong>push State to 10-4 in Starkville</strong></a>.</li><li>🐯 <strong>No. 4 LSU 86, Washington State 63:</strong> <strong>Brice Dessert</strong> scored 20 as <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401921814" target="_blank" rel="noopener noreferrer"><strong>LSU stayed unbeaten at 13-0</strong></a>.</li><li>🔴 <strong>Oklahoma 69, UL Monroe 60:</strong> <strong>Pop Isaacs</strong> <a href="https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401906814" target="_blank" rel="noopener noreferrer"><strong>led OU (9-5) with 15 points</strong></a>.</li></ul>
+<p class="subhead"><strong>Women's hoops:</strong></p>
+<ul class="brief"><li>🐱 <strong>No. 5 Kentucky 81, Kent State 42:</strong> With dad <strong>Shaquille O'Neal</strong> watching for the first time this season, <strong>Me'Arah O'Neal</strong> scored <a href="https://ukathletics.com/news/2026/12/28/oneal-leads-no-5-kentucky-past-kent-state/" target="_blank" rel="noopener noreferrer"><strong>a career-high 27 points on 9-of-13 shooting</strong></a> and <strong>Clara Strack</strong> posted 13 points and 15 rebounds as Kentucky stretched its school-record start to 14-0.</li><li>🐔 <strong>No. 1 South Carolina 107, Gardner-Webb 38:</strong> <strong>Joyce Edwards</strong> scored 18 points and <strong>Tessa Johnson</strong> added 16 points, 10 assists and seven rebounds as the Gamecocks <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911502" target="_blank" rel="noopener noreferrer"><strong>rolled to 16-0 in Columbia</strong></a>.</li><li>⚓ <strong>No. 13 Vanderbilt 98, Little Rock 46:</strong> <strong>Mikayla Blakes</strong> scored 28 points and <strong>Mia Woolfolk</strong> grabbed 12 rebounds in <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918839" target="_blank" rel="noopener noreferrer"><strong>a 52-point rout</strong></a>.</li><li>🐶 <strong>Georgia 82, Georgia Southern 44:</strong> <strong>Blessing Adebanjo</strong> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912987" target="_blank" rel="noopener noreferrer"><strong>finished with 22 points and 12 rebounds in Athens</strong></a>.</li><li>🤘 <strong>No. 3 Texas 76, Harvard 60:</strong> <strong>Madison Booker</strong> scored 18 as <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913926" target="_blank" rel="noopener noreferrer"><strong>Texas moved to 16-0</strong></a>.</li><li>🐗 <strong>Arkansas 93, UL Monroe 66:</strong> <strong>Jianna Morris</strong> <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918654" target="_blank" rel="noopener noreferrer"><strong>scored 18 for Arkansas (12-1)</strong></a>.</li><li><strong>Also final:</strong> Mississippi State (13-1) <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918562" target="_blank" rel="noopener noreferrer"><strong>beat Jackson State 85-44</strong></a> behind <strong>Cali Smallwood's</strong> 23 points.</li><li><strong>Also final:</strong> Auburn (11-4) <a href="https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401928220" target="_blank" rel="noopener noreferrer"><strong>beat South Alabama 79-61</strong></a> behind <strong>Zaniyah Williams'</strong> 16 points and <strong>Jessica Peterson</strong>'s 12 rebounds.</li></ul>
 </section>
-<section class="el el-numbers" id="the-sec-is-2-1-so-far">
-<p class="kicker">🏈 BOWL SCORECARD</p><h2 class="el-head">The SEC is 2-1 so far</h2>
-<ul class="numbers"><li><span class="big">2-1</span>SEC record in bowls and the Playoff combined, with 10 games to go</li><li><span class="big">1-0</span>Bowl games outside the Playoff</li><li><span class="big">1-1</span>College Football Playoff</li></ul>
-<p><strong>Results</strong></p>
-<ul class="numbers"><li><span class="big">No. 13 Alabama 37, Cincinnati 27</span><a href="https://www.espn.com/college-football/recap?gameId=401874406" target="_blank" rel="noopener noreferrer"><strong>Gasparilla Bowl</strong></a> · Fri. Dec. 18</li><li><span class="big">No. 5 Texas 44, No. 12 Boise State 18</span><a href="https://www.espn.com/college-football/recap?gameId=401874297" target="_blank" rel="noopener noreferrer"><strong>CFP First Round</strong></a> · Sat. Dec. 19</li><li><span class="big">No. 11 Iowa 25, No. 6 Tennessee 24</span><a href="https://www.espn.com/college-football/recap?gameId=401874296" target="_blank" rel="noopener noreferrer"><strong>CFP First Round</strong></a> · Sat. Dec. 19</li></ul>
-<p><strong>Up next</strong></p>
-<ul class="numbers"><li><span class="big">🐔 South Carolina vs. East Carolina</span>Tue. Dec. 29 · 2 p.m. · ESPN · Birmingham Bowl</li><li><span class="big">🦅 Auburn vs. Louisville</span>Wed. Dec. 30 · 11:30 a.m. · ESPN · Gator Bowl</li><li><span class="big">🐱 Kentucky vs. Penn State</span>Wed. Dec. 30 · 3 p.m. · ESPN · Music City Bowl</li><li><span class="big">🐊 Florida vs. Nebraska</span>Thu. Dec. 31 · noon · ESPN · ReliaQuest Bowl</li><li><span class="big">🦈 Ole Miss vs. No. 12 USC</span>Thu. Dec. 31 · 3:45 p.m. · ESPN · Las Vegas Bowl</li><li><span class="big">🐯 Missouri vs. Baylor</span>Thu. Dec. 31 · 7:30 p.m. · ESPN · Texas Bowl</li><li><span class="big">🐶 No. 1 Georgia vs. No. 8 BYU</span>Fri. Jan. 1 · 4 p.m. · ABC/ESPN · Peach Bowl (CFP Quarterfinal)</li><li><span class="big">🤘 No. 5 Texas vs. No. 4 Wake Forest</span>Fri. Jan. 1 · 8 p.m. · ESPN · Rose Bowl (CFP Quarterfinal)</li><li><span class="big">🔴 No. 14 Oklahoma vs. No. 25 Wisconsin</span>Sat. Jan. 2 · noon · ABC · Citrus Bowl</li><li><span class="big">🐯 LSU vs. Iowa State</span>Sat. Jan. 2 · 7:30 p.m. · ABC · Liberty Bowl</li></ul>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-numbers" id="the-sec-is-2-1-with-10-to-play">
+<p class="sec-label"><span class="sec-name">The Daily Grind</span> <span class="sec-sub">The numbers behind the news</span></p><p class="kicker">🏈 BOWL SCORECARD</p><h2 class="el-head">The SEC is 2-1 with 10 to play</h2>
+
+<ul class="numbers"><li><span class="big">2-1</span>SEC record in bowls and the Playoff combined (1-0 bowls, 1-1 Playoff)</li><li><span class="big">10</span>Remaining SEC bowl and Playoff games from today through Saturday</li><li><span class="big">Jan. 4 to Feb. 8</span>Extended 2027 football transfer portal window</li></ul>
+<p class="subhead"><strong>Remaining schedule (all times ET)</strong></p>
+<ul class="numbers"><li><span class="big">🐔 South Carolina vs. East Carolina</span>Today · 2 p.m. · ESPN · Birmingham Bowl</li><li><span class="big">🦅 Auburn vs. Louisville</span>Wed. Dec. 30 · 11:30 a.m. · ESPN · Gator Bowl</li><li><span class="big">🐱 Kentucky vs. Penn State</span>Wed. Dec. 30 · 3 p.m. · ESPN · Music City Bowl</li><li><span class="big">🐊 Florida vs. Nebraska</span>Thu. Dec. 31 · noon · ESPN · ReliaQuest Bowl</li><li><span class="big">🦈 Ole Miss vs. No. 12 USC</span>Thu. Dec. 31 · 3:45 p.m. · ESPN · Las Vegas Bowl</li><li><span class="big">🐯 Missouri vs. Baylor</span>Thu. Dec. 31 · 7:30 p.m. · ESPN · Texas Bowl</li><li><span class="big">🐶 No. 1 Georgia vs. No. 8 BYU</span>Fri. Jan. 1 · 4 p.m. · ABC/ESPN · Peach Bowl (Playoff QF)</li><li><span class="big">🤘 No. 5 Texas vs. No. 4 Wake Forest</span>Fri. Jan. 1 · 8 p.m. · ESPN · Rose Bowl (Playoff QF)</li><li><span class="big">🔴 No. 14 Oklahoma vs. No. 25 Wisconsin</span>Sat. Jan. 2 · noon · ABC · Citrus Bowl</li><li><span class="big">🐯 LSU vs. Iowa State</span>Sat. Jan. 2 · 7:30 p.m. · ABC · Liberty Bowl</li></ul>
 </section>
-<section class="el el-quick-hits" id="a-signing-date-in-sight">
-<p class="kicker">⚖️ PCSA</p><h2 class="el-head">A signing date in sight</h2>
-<p>Ross Dellenger says a signing of the Protect College Sports Act is <a href="https://x.com/RossDellenger/status/2137321596931264911" target="_blank" rel="noopener noreferrer"><strong>tentatively expected Jan. 4 at the White House</strong></a>.</p>
-</section>
-<section class="el el-closer" id="see-you-tomorrow">
-<h2 class="el-head">See you tomorrow</h2>
-<p>South Carolina opens the SEC's bowl week Tuesday in Birmingham.</p>
+<div class="cup-rule" role="separator" aria-hidden="true"><svg viewBox="0 0 32 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/><path d="M22 12h2.5a3 3 0 0 1 0 6H22"/><path d="M10 6.5c0-1.5 1.2-1.5 1.2-3M15 6.5c0-1.5 1.2-1.5 1.2-3"/></svg></div>
+<section class="el el-closer closer" id="one-for-the-road">
+<h2 class="sec-label"><span class="sec-name">One for the Road</span> <span class="sec-sub">A closing nugget</span></h2>
+<p class="nugget">If Pasadena's storm hits as forecast, Friday's Texas-Wake Forest Rose Bowl could see <a href="https://www.on3.com/news/rose-bowl-officials-no-chance-wake-forest-texas-quarterfinal-gets-moved-despite-flood-watch/" target="_blank" rel="noopener noreferrer"><strong>the most rainfall at "The Granddaddy of Them All" in more than 70 years</strong></a>. Pack a poncho.</p>
+<p class="signoff">See you at sunrise.</p>
+<p class="sig"><a href="https://x.com/wakeupSEC" target="_blank" rel="noopener noreferrer">@wakeupSEC</a> · <a href="https://wakeupsec.com">wakeupsec.com</a></p>
 </section>
 </main>
 
