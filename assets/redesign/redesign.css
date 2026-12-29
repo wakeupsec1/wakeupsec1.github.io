@@ -319,3 +319,92 @@ ul.scoreboard li.pending { background: transparent; color: var(--muted); border:
 
 /* Dec 29, 2026 (t1378u): numbered-list headers sit on their own line with a blank line below */
 strong.item-head { display: block; margin-bottom: 0.9em; }
+
+/* Dec 29, 2026: expandable hoops scoreboard cards (opt-in; HOOPS_CARDS.md) */
+ul.scoreboard.sb-cards { align-items: start; }
+ul.scoreboard.sb-cards > li { min-width: 0; }
+ul.scoreboard.sb-cards > li.sb-expandable { padding-bottom: 4px; }
+ul.scoreboard.sb-cards > li.sb-expandable > .sb-note {
+  min-height: 40px;
+  margin-top: 5px;
+  padding: 10px 50px 8px 0;
+  border-top: 1px solid var(--stone);
+  line-height: 1.6;
+}
+ul.scoreboard .sb-more { position: relative; margin: 0; padding: 0; }
+ul.scoreboard .sb-more > summary {
+  position: absolute;
+  top: -41px;
+  right: -6px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 50%;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+ul.scoreboard .sb-more > summary::-webkit-details-marker { display: none; }
+ul.scoreboard .sb-more-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: var(--pine);
+  color: var(--cream);
+  font: 400 1.25rem/1 var(--sans);
+}
+ul.scoreboard .sb-more-icon::before { content: "+"; }
+ul.scoreboard .sb-more[open] > summary .sb-more-icon { background: var(--gold); color: var(--pine); }
+ul.scoreboard .sb-more[open] > summary .sb-more-icon::before { content: "\−"; }
+ul.scoreboard .sb-more > summary:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 0; }
+ul.scoreboard .sb-more-body {
+  margin: 2px 0 8px;
+  padding: 10px 12px;
+  background: #EEF3E8;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+}
+ul.scoreboard .sb-more-body p,
+ul.scoreboard .sb-featured-body p,
+ul.scoreboard .sb-card-legacy p {
+  margin: 0;
+  font: 400 0.95rem/1.45 var(--sans);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+ul.scoreboard .sb-more-body p + p,
+ul.scoreboard .sb-featured-body p + p { margin-top: 0.45rem; }
+ul.scoreboard.sb-cards > li.sb-featured {
+  border-color: var(--gold);
+  box-shadow: inset 4px 0 0 var(--pine);
+  padding-left: 17px;
+}
+ul.scoreboard .sb-featured-body {
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px solid var(--stone);
+}
+ul.scoreboard .sb-featured-label {
+  display: block;
+  margin-bottom: 5px;
+  font: 700 0.68rem/1.2 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta-ink);
+}
+ul.scoreboard.sb-cards > li.sb-featured > .sb-note { margin-bottom: 0; }
+ul.scoreboard .sb-more-no-note { padding-top: 44px; }
+ul.scoreboard .sb-more-no-note > summary { top: 0; }
+@media (max-width: 640px) {
+  ul.scoreboard.sb-cards > li { padding-left: 12px; padding-right: 12px; }
+  ul.scoreboard.sb-cards > li.sb-featured { padding-left: 15px; }
+  ul.scoreboard .sb-more-body p,
+  ul.scoreboard .sb-featured-body p { font-size: 0.92rem; }
+}
