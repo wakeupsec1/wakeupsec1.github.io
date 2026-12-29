@@ -408,3 +408,16 @@ ul.scoreboard .sb-more-no-note > summary { top: 0; }
   ul.scoreboard .sb-more-body p,
   ul.scoreboard .sb-featured-body p { font-size: 0.92rem; }
 }
+
+/* Dec 29, 2026 (t1388u): numbered items collapse to tap-to-open rows */
+details.item-more { border: 1px solid rgba(201,162,39,.45); border-radius: 12px; background: #fffdf7; margin: 0 0 10px; }
+details.item-more > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; min-height: 48px; }
+details.item-more > summary::-webkit-details-marker { display: none; }
+details.item-more .im-head { font: 700 1rem/1.35 var(--sans); color: var(--pine); }
+details.item-more .im-icon { flex: 0 0 28px; height: 28px; border-radius: 50%; background: var(--pine); color: var(--cream); display: flex; align-items: center; justify-content: center; font: 700 1.1rem/1 var(--sans); }
+details.item-more .im-icon::before { content: "+"; }
+details.item-more[open] .im-icon { background: var(--gold); color: var(--pine); }
+details.item-more[open] .im-icon::before { content: "\2212"; }
+details.item-more > summary:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 2px; border-radius: 12px; }
+details.item-more .im-body { padding: 0 16px 14px; }
+details.item-more .im-body > p:last-child { margin-bottom: 0; }
