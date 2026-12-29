@@ -316,3 +316,6 @@ ul.scoreboard li.pending { background: transparent; color: var(--muted); border:
   table.brief-table { font-size: 0.75rem; }
   table.brief-table th, table.brief-table td { padding-left: 0.3rem; padding-right: 0.3rem; }
 }
+
+/* Dec 29, 2026 (t1378u): numbered-list headers sit on their own line with a blank line below */
+strong.item-head { display: block; margin-bottom: 0.9em; }
