@@ -421,3 +421,4 @@ details.item-more[open] .im-icon::before { content: "\2212"; }
 details.item-more > summary:focus-visible { outline: 3px solid var(--sunrise); outline-offset: 2px; border-radius: 12px; }
 details.item-more .im-body { padding: 0 16px 14px; }
 details.item-more .im-body > p:last-child { margin-bottom: 0; }
+.moves li > .move-body:only-child { grid-column: 1 / -1; }
